@@ -1,0 +1,519 @@
+{
+  "date": "2025-05-15",
+  "canopy_year": 2025,
+  "source_grid_m": 30,
+  "patches": [
+    {
+      "id": "nw",
+      "name": "Northwest",
+      "coordinate": [
+        -74.2420244494291,
+        41.71323166953213
+      ],
+      "cells": 33,
+      "canopy_median": 78.0,
+      "canopy_range": [
+        70,
+        88
+      ],
+      "sun_median": 11.166666984558105
+    },
+    {
+      "id": "se",
+      "name": "Southeast",
+      "coordinate": [
+        -74.23950983666427,
+        41.7124044227678
+      ],
+      "cells": 50,
+      "canopy_median": 84.0,
+      "canopy_range": [
+        74,
+        90
+      ],
+      "sun_median": 13.0
+    }
+  ],
+  "sites": [
+    {
+      "id": "A",
+      "longitude": -74.2378663618687,
+      "latitude": 41.72941679152082,
+      "row": 183,
+      "column": 454,
+      "elevation_m": 504.7840576171875,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 0,
+      "slope_deg": 8.629700660705566,
+      "aspect_grid_deg": 350.47088623046875,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest cell to AOI grid centroid among nonwater/nondeveloped NLCD2016 cells with canopy <=30% and daily hours >= AOI valid-land median; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false,
+      "coordinate": [
+        -74.2378663618687,
+        41.72941679152082
+      ],
+      "source_polygon": "392847277"
+    },
+    {
+      "id": "B",
+      "longitude": -74.23567662569505,
+      "latitude": 41.73156392639256,
+      "row": 175,
+      "column": 460,
+      "elevation_m": 479.9594421386719,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 80,
+      "slope_deg": 9.448644638061523,
+      "aspect_grid_deg": 341.7895202636719,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest valid-land cell at least 300 m from A, with canopy >=80% and potential sunlight within 0.2 hours of A; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false,
+      "distance_from_a_m": 300.0,
+      "coordinate": [
+        -74.23567662569505,
+        41.73156392639256
+      ],
+      "source_polygon": "392847277"
+    },
+    {
+      "id": "C",
+      "longitude": -74.22152136734977,
+      "latitude": 41.73876455580087,
+      "row": 148,
+      "column": 499,
+      "elevation_m": 331.6286315917969,
+      "potential_direct_sun_hours": 13.0,
+      "canopy_percent": 66,
+      "slope_deg": 4.732219219207764,
+      "aspect_grid_deg": 188.46559143066406,
+      "soil": {
+        "mukey": "295456",
+        "musym": "BOD",
+        "muname": "Bath-Nassau-Rock outcrop complex, hilly",
+        "dominant_component": "Bath",
+        "dominant_drainage": "Well drained",
+        "major_components": "Bath 40%; Nassau 25%; Rock outcrop 15%"
+      },
+      "sampling_rule": "Existing cinnamon fern record with smallest reported positional accuracy (ties by source URL); environmental values sampled at containing 30m cell.",
+      "is_plant_observation": true,
+      "observation_url": "https://www.inaturalist.org/observations/277257083",
+      "observation_accuracy_m": 3.0,
+      "observation_longitude": -74.2213583333,
+      "observation_latitude": 41.73868666669999,
+      "coordinate": [
+        -74.2213583333,
+        41.73868666669999
+      ],
+      "source_polygon": "392831010"
+    }
+  ],
+  "soil_units": {
+    "295533": {
+      "mukey": "295533",
+      "symbol": "RXC",
+      "name": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+      "components": [
+        {
+          "name": "Rock outcrop",
+          "percent": 45.0,
+          "cokey": "28295314",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": []
+        },
+        {
+          "name": "Arnot",
+          "percent": 35.0,
+          "cokey": "28295312",
+          "drainage": "Somewhat excessively drained",
+          "mineral_ph_range": [
+            5.0,
+            5.3
+          ],
+          "horizons": [
+            {
+              "mukey": "295533",
+              "cokey": "28295312",
+              "chkey": "84969218",
+              "hzname": "Oe",
+              "hzdept_r": "0",
+              "hzdepb_r": "2",
+              "ph1to1h2o_r": "4.8",
+              "awc_r": "0.23",
+              "sandtotal_r": null,
+              "silttotal_r": null,
+              "claytotal_r": null,
+              "om_r": "80"
+            },
+            {
+              "mukey": "295533",
+              "cokey": "28295312",
+              "chkey": "84969215",
+              "hzname": "A",
+              "hzdept_r": "2",
+              "hzdepb_r": "8",
+              "ph1to1h2o_r": "5.3",
+              "awc_r": "0.15",
+              "sandtotal_r": "30",
+              "silttotal_r": "56",
+              "claytotal_r": "14",
+              "om_r": "11"
+            },
+            {
+              "mukey": "295533",
+              "cokey": "28295312",
+              "chkey": "84969217",
+              "hzname": "Bw1",
+              "hzdept_r": "8",
+              "hzdepb_r": "30",
+              "ph1to1h2o_r": "5",
+              "awc_r": "0.14",
+              "sandtotal_r": "34",
+              "silttotal_r": "54",
+              "claytotal_r": "12",
+              "om_r": "3"
+            }
+          ]
+        },
+        {
+          "name": "Lordstown",
+          "percent": 10.0,
+          "cokey": "28295313",
+          "drainage": "Well drained",
+          "mineral_ph_range": [
+            5.0,
+            5.5
+          ],
+          "horizons": [
+            {
+              "mukey": "295533",
+              "cokey": "28295313",
+              "chkey": "84969220",
+              "hzname": "Bw1",
+              "hzdept_r": "18",
+              "hzdepb_r": "43",
+              "ph1to1h2o_r": "5",
+              "awc_r": "0.17",
+              "sandtotal_r": "34",
+              "silttotal_r": "54",
+              "claytotal_r": "12",
+              "om_r": "3"
+            },
+            {
+              "mukey": "295533",
+              "cokey": "28295313",
+              "chkey": "84969219",
+              "hzname": "Ap",
+              "hzdept_r": "0",
+              "hzdepb_r": "18",
+              "ph1to1h2o_r": "5.5",
+              "awc_r": "0.18",
+              "sandtotal_r": "30",
+              "silttotal_r": "56",
+              "claytotal_r": "14",
+              "om_r": "5"
+            }
+          ]
+        },
+        {
+          "name": "Wurtsboro",
+          "percent": 5.0,
+          "cokey": "28295310",
+          "drainage": "Moderately well drained",
+          "mineral_ph_range": [
+            4.6,
+            4.6
+          ],
+          "horizons": [
+            {
+              "mukey": "295533",
+              "cokey": "28295310",
+              "chkey": "84969208",
+              "hzname": "H1",
+              "hzdept_r": "0",
+              "hzdepb_r": "15",
+              "ph1to1h2o_r": "4.6",
+              "awc_r": "0.13",
+              "sandtotal_r": "45",
+              "silttotal_r": "43",
+              "claytotal_r": "12",
+              "om_r": "4"
+            },
+            {
+              "mukey": "295533",
+              "cokey": "28295310",
+              "chkey": "84969209",
+              "hzname": "H2",
+              "hzdept_r": "15",
+              "hzdepb_r": "48",
+              "ph1to1h2o_r": "4.6",
+              "awc_r": "0.12",
+              "sandtotal_r": "66.9",
+              "silttotal_r": "23.1",
+              "claytotal_r": "10",
+              "om_r": "1.5"
+            }
+          ]
+        },
+        {
+          "name": "Tuller",
+          "percent": 5.0,
+          "cokey": "28295311",
+          "drainage": "Somewhat poorly drained",
+          "mineral_ph_range": [
+            4.8,
+            5.0
+          ],
+          "horizons": [
+            {
+              "mukey": "295533",
+              "cokey": "28295311",
+              "chkey": "84969211",
+              "hzname": "H1",
+              "hzdept_r": "0",
+              "hzdepb_r": "18",
+              "ph1to1h2o_r": "4.8",
+              "awc_r": "0.09",
+              "sandtotal_r": "30.4",
+              "silttotal_r": "55.6",
+              "claytotal_r": "14",
+              "om_r": "5"
+            },
+            {
+              "mukey": "295533",
+              "cokey": "28295311",
+              "chkey": "84969212",
+              "hzname": "H2",
+              "hzdept_r": "18",
+              "hzdepb_r": "46",
+              "ph1to1h2o_r": "5",
+              "awc_r": "0.08",
+              "sandtotal_r": "63.8",
+              "silttotal_r": "26.2",
+              "claytotal_r": "10",
+              "om_r": "1.5"
+            }
+          ]
+        }
+      ],
+      "source_polygon": "392847277"
+    },
+    "295456": {
+      "mukey": "295456",
+      "symbol": "BOD",
+      "name": "Bath-Nassau-Rock outcrop complex, hilly",
+      "components": [
+        {
+          "name": "Bath",
+          "percent": 40.0,
+          "cokey": "28294905",
+          "drainage": "Well drained",
+          "mineral_ph_range": [
+            5.3,
+            5.3
+          ],
+          "horizons": [
+            {
+              "mukey": "295456",
+              "cokey": "28294905",
+              "chkey": "84968527",
+              "hzname": "H1",
+              "hzdept_r": "0",
+              "hzdepb_r": "15",
+              "ph1to1h2o_r": "5.3",
+              "awc_r": "0.15",
+              "sandtotal_r": "32.1",
+              "silttotal_r": "55.9",
+              "claytotal_r": "12",
+              "om_r": "4.5"
+            },
+            {
+              "mukey": "295456",
+              "cokey": "28294905",
+              "chkey": "84968528",
+              "hzname": "H2",
+              "hzdept_r": "15",
+              "hzdepb_r": "71",
+              "ph1to1h2o_r": "5.3",
+              "awc_r": "0.13",
+              "sandtotal_r": "45",
+              "silttotal_r": "43",
+              "claytotal_r": "12",
+              "om_r": "1"
+            }
+          ]
+        },
+        {
+          "name": "Nassau",
+          "percent": 25.0,
+          "cokey": "28294906",
+          "drainage": "Somewhat excessively drained",
+          "mineral_ph_range": [
+            5.0,
+            5.0
+          ],
+          "horizons": [
+            {
+              "mukey": "295456",
+              "cokey": "28294906",
+              "chkey": "84968530",
+              "hzname": "H1",
+              "hzdept_r": "0",
+              "hzdepb_r": "15",
+              "ph1to1h2o_r": "5",
+              "awc_r": "0.12",
+              "sandtotal_r": "30.4",
+              "silttotal_r": "55.6",
+              "claytotal_r": "14",
+              "om_r": "4"
+            },
+            {
+              "mukey": "295456",
+              "cokey": "28294906",
+              "chkey": "84968531",
+              "hzname": "H2",
+              "hzdept_r": "15",
+              "hzdepb_r": "41",
+              "ph1to1h2o_r": "5",
+              "awc_r": "0.1",
+              "sandtotal_r": "30.4",
+              "silttotal_r": "55.6",
+              "claytotal_r": "14",
+              "om_r": "1"
+            }
+          ]
+        },
+        {
+          "name": "Rock outcrop",
+          "percent": 15.0,
+          "cokey": "28294907",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": [
+            {
+              "mukey": "295456",
+              "cokey": "28294907",
+              "chkey": "84968533",
+              "hzname": "H1",
+              "hzdept_r": "0",
+              "hzdepb_r": "152",
+              "ph1to1h2o_r": null,
+              "awc_r": null,
+              "sandtotal_r": null,
+              "silttotal_r": null,
+              "claytotal_r": null,
+              "om_r": null
+            }
+          ]
+        },
+        {
+          "name": "Hudson",
+          "percent": 5.0,
+          "cokey": "28294901",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": []
+        },
+        {
+          "name": "Manlius",
+          "percent": 5.0,
+          "cokey": "28294902",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": []
+        },
+        {
+          "name": "Mardin",
+          "percent": 5.0,
+          "cokey": "28294903",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": []
+        },
+        {
+          "name": "Volusia",
+          "percent": 5.0,
+          "cokey": "28294904",
+          "drainage": null,
+          "mineral_ph_range": null,
+          "horizons": []
+        }
+      ],
+      "source_polygon": "392831010"
+    }
+  },
+  "canopy_overlay": {
+    "path": "habitat-story/canopy-soft.png",
+    "coordinates": [
+      [
+        -74.40257888908764,
+        41.77996830300742
+      ],
+      [
+        -74.1934510909446,
+        41.77996830300742
+      ],
+      [
+        -74.1934510909446,
+        41.645180733289386
+      ],
+      [
+        -74.40257888908764,
+        41.645180733289386
+      ]
+    ]
+  },
+  "input_sha256": {
+    "canopy": {
+      "path": "source-data/final_maps/data/canopy_2025_30m_ne.tif",
+      "sha256": "f68ea11ba1d522d5dcb6c8058ad7923179b094398b3deee8a5eef681f3893521"
+    },
+    "canopy_context": {
+      "path": "source-data/final_maps/data/canopy_2025_30m.tif",
+      "sha256": "bcc1e3ae9359a8435b96ac58a4497b2b191ba4f4543e5f3ebb5cf4bd06cf47b6"
+    },
+    "daily": {
+      "path": "source-data/final_maps/solar/qgis_run/potential_direct_sun_hours_2025-05-15.tif",
+      "sha256": "12d5dbfb2641bc78a62e83c75b76a8d77f688060c5f901c9a97dbee47f02056b"
+    },
+    "patches": {
+      "path": "source-data/final_maps/narrative_ridge/slope-patches.geojson",
+      "sha256": "803e57c7504cee49a7aacca9bd03cfb36cf587df7a4153601b590961d83ae609"
+    },
+    "soils": {
+      "path": "source-data/final_maps/data/northeast_soils.geojson",
+      "sha256": "c451feae6518bdc0b9f00f9418b10161fdbd6b8f2ad1a37407d9c504085fa5f1"
+    },
+    "components": {
+      "path": "source-data/final_maps/data/soil_components.json",
+      "sha256": "742f0b473b85794a648e11b94d37130dcd0d8827cc1782f40eafcd0e6d94858f"
+    },
+    "horizons": {
+      "path": "source-data/final_maps/data/soil_horizons.json",
+      "sha256": "729afedf97c86828769bdc57de9be586a140c70d7156b7fdc72574e86f5332c2"
+    }
+  },
+  "limits": [
+    "Canopy cover is crown area fraction, not hours or percent light transmission.",
+    "Canopy and sunlight are independent evidence; no multiplication of hours by uncovered fraction.",
+    "Soil component percentages apply to the map unit, not spatial component footprints or point-level probabilities.",
+    "pH ranges are representative component horizons intersecting the upper 30 cm; not a measured pH at A, B or C.",
+    "C observation lies in the same 30 m grid cell and polygon used for environmental sampling.",
+    "Canopy display colors softened at 13.5 m; original cells/statistics unchanged."
+  ]
+}

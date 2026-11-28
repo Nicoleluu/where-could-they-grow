@@ -1,0 +1,217 @@
+{
+  "source": "USGS 3DEP, existing 30 m DEM and GDAL-derived aspect/slope",
+  "source_crs": "EPSG:32618",
+  "selection": "Illustrative ridge south of Lake Minnewaska; crest follows cross-profile local maxima. Two contiguous aspect patches on opposite flanks.",
+  "method": {
+    "cross_section_bearing_deg": 120,
+    "along_spacing_m": 30,
+    "cross_profile_search_m": [
+      -180,
+      180
+    ],
+    "crest_locator_smoothing_sigma_cells": 1,
+    "interpolated_locator_step_m": 15,
+    "slope_patch_along_m": [
+      -270,
+      90
+    ],
+    "patch_distance_from_crest_m": [
+      60,
+      180
+    ],
+    "minimum_patch_slope_deg": 8,
+    "patch_direction_sectors_deg": {
+      "nw": [
+        270,
+        360
+      ],
+      "se": [
+        90,
+        180
+      ]
+    },
+    "connectivity": 4,
+    "note": "Locator interpolation does not improve 30 m source resolution. The smoothing is only for tracing the illustrative crest; aspect, slope and elevations retain original values. Selection thresholds are cartographic, not plant criteria."
+  },
+  "ridge_length_m": 582.4922359505288,
+  "ridge_elevation_range_m": [
+    522.9312699848283,
+    536.3794027103473
+  ],
+  "ridge_label_coordinate": [
+    -74.24095049619234,
+    41.71255875361494
+  ],
+  "camera_center": [
+    -74.24082846337765,
+    41.712713953761295
+  ],
+  "profile_checks": [
+    {
+      "along_m": -390,
+      "crest_m": 527.3566188914174,
+      "nw_drop_at_180m": 41.300302198347254,
+      "se_drop_at_180m": 39.94323344052418
+    },
+    {
+      "along_m": -360,
+      "crest_m": 527.6014097848335,
+      "nw_drop_at_180m": 43.846312527054806,
+      "se_drop_at_180m": 40.06626528834522
+    },
+    {
+      "along_m": -330,
+      "crest_m": 526.1297928265526,
+      "nw_drop_at_180m": 42.16352345582368,
+      "se_drop_at_180m": 42.01686417696811
+    },
+    {
+      "along_m": -300,
+      "crest_m": 524.9509189827736,
+      "nw_drop_at_180m": 39.6110199587668,
+      "se_drop_at_180m": 43.96694245190105
+    },
+    {
+      "along_m": -270,
+      "crest_m": 526.3925123726011,
+      "nw_drop_at_180m": 41.94776280907672,
+      "se_drop_at_180m": 45.82114140687179
+    },
+    {
+      "along_m": -240,
+      "crest_m": 524.1473997732896,
+      "nw_drop_at_180m": 39.90588407501133,
+      "se_drop_at_180m": 47.28502066492746
+    },
+    {
+      "along_m": -210,
+      "crest_m": 524.2569910410863,
+      "nw_drop_at_180m": 40.326953563606594,
+      "se_drop_at_180m": 47.67602049306038
+    },
+    {
+      "along_m": -180,
+      "crest_m": 522.9312699848283,
+      "nw_drop_at_180m": 39.591312154902994,
+      "se_drop_at_180m": 50.1343237096421
+    },
+    {
+      "along_m": -150,
+      "crest_m": 524.7042225504354,
+      "nw_drop_at_180m": 40.85174100649226,
+      "se_drop_at_180m": 48.865183852358655
+    },
+    {
+      "along_m": -120,
+      "crest_m": 523.9410990131041,
+      "nw_drop_at_180m": 40.57457300010714,
+      "se_drop_at_180m": 51.49882312035538
+    },
+    {
+      "along_m": -90,
+      "crest_m": 527.6120711882772,
+      "nw_drop_at_180m": 43.16048708845062,
+      "se_drop_at_180m": 48.66347549067882
+    },
+    {
+      "along_m": -60,
+      "crest_m": 531.1203020827792,
+      "nw_drop_at_180m": 43.05943374681419,
+      "se_drop_at_180m": 44.826076855049905
+    },
+    {
+      "along_m": -30,
+      "crest_m": 529.6573787585896,
+      "nw_drop_at_180m": 43.215574498345404,
+      "se_drop_at_180m": 46.32149102480821
+    },
+    {
+      "along_m": 0,
+      "crest_m": 530.2643646361541,
+      "nw_drop_at_180m": 42.19932933652939,
+      "se_drop_at_180m": 45.01381602955536
+    },
+    {
+      "along_m": 30,
+      "crest_m": 532.1041592290812,
+      "nw_drop_at_180m": 41.27368029327636,
+      "se_drop_at_180m": 44.77649443415828
+    },
+    {
+      "along_m": 60,
+      "crest_m": 533.3887729334429,
+      "nw_drop_at_180m": 36.19174907108487,
+      "se_drop_at_180m": 43.52697950048724
+    },
+    {
+      "along_m": 90,
+      "crest_m": 535.2460012756528,
+      "nw_drop_at_180m": 31.458009665568852,
+      "se_drop_at_180m": 43.62295833088018
+    },
+    {
+      "along_m": 120,
+      "crest_m": 535.5464652478246,
+      "nw_drop_at_180m": 28.082986726895115,
+      "se_drop_at_180m": 42.62779714259648
+    },
+    {
+      "along_m": 150,
+      "crest_m": 536.3794027103473,
+      "nw_drop_at_180m": 26.165463360366402,
+      "se_drop_at_180m": 42.73613430554832
+    }
+  ],
+  "patches": [
+    {
+      "id": "nw",
+      "name": "Northwest",
+      "color": "#86b9ca",
+      "cell_count": 33,
+      "area_ha": 2.9699999999999998,
+      "mean_aspect_deg": 298.0668479638603,
+      "aspect_range_deg": [
+        276.39886474609375,
+        318.6053466796875
+      ],
+      "median_slope_deg": 18.028146743774414,
+      "median_elevation_m": 496.79498291015625,
+      "label_coordinate": [
+        -74.2420244494291,
+        41.71323166953213
+      ],
+      "center_utm": [
+        563055.0,
+        4618215.0
+      ]
+    },
+    {
+      "id": "se",
+      "name": "Southeast",
+      "color": "#dfb66b",
+      "cell_count": 50,
+      "area_ha": 4.5,
+      "mean_aspect_deg": 127.07463837421221,
+      "aspect_range_deg": [
+        101.58857727050781,
+        137.2518310546875
+      ],
+      "median_slope_deg": 17.059782028198242,
+      "median_elevation_m": 499.9303436279297,
+      "label_coordinate": [
+        -74.23950983666427,
+        41.7124044227678
+      ],
+      "center_utm": [
+        563265.0,
+        4618125.0
+      ]
+    }
+  ],
+  "limits": "Illustrative DEM-derived crest and selected slope patches, not a surveyed named ridgeline. Aspect colors are not sunlight hours or suitability.",
+  "input_sha256": {
+    "dem_30m_ne": "f0f90c626491bf9262e1145f56c117d23ee09d6c476afa902e7331c6be25d038",
+    "aspect_ne": "5fa7849f000897b3c3dedadf51618e7936e226de36f7c9332670956151eaa481",
+    "slope_ne": "ba845859698d757bc44665a465e0197923ebd2024f29ab0541988a92d1aa3626"
+  }
+}

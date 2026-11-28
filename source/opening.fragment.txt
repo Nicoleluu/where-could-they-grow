@@ -1,0 +1,188 @@
+<div id="plant-opening-preview" aria-label="Where Could They Grow? Scroll-driven opening preview">
+  <svg class="plant-sticker-definitions" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none"><defs>
+    <filter id="plant-sticker-edge" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceAlpha" result="paper-shape"><feFuncA type="linear" slope="7" intercept="-.18"/></feComponentTransfer>
+      <feMorphology in="paper-shape" operator="dilate" radius="2" result="paper-edge"/>
+      <feFlood flood-color="#fff" result="paper-white"/>
+      <feComposite in="paper-white" in2="paper-edge" operator="in" result="paper-cutout"/>
+      <feMerge><feMergeNode in="paper-cutout"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feDropShadow dx="0" dy="1" stdDeviation=".6" flood-color="#526b60" flood-opacity=".10"/>
+    </filter>
+  </defs></svg>
+  <style>
+    @font-face{font-family:PreviewGridnik;src:url('__GRIDNIK__') format('truetype');font-weight:400;font-display:swap}
+    @font-face{font-family:PreviewInter;src:url('__INTER__') format('woff2');font-weight:400;font-display:swap}
+    #plant-opening-preview{--ink:#353c42;--muted:#757e84;--scene-height:650px;width:100%;color:var(--ink);background:#fff;font-family:PreviewInter,Inter,Arial,sans-serif;font-weight:400;color-scheme:light}
+    #plant-opening-preview *{box-sizing:border-box}
+    #plant-opening-preview .opening-scroll{height:var(--scene-height);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:none;position:relative;touch-action:pan-y}
+    #plant-opening-preview .opening-scroll::-webkit-scrollbar{display:none;width:0;height:0}
+    #plant-opening-preview .scroll-track{height:calc(var(--scene-height) * 6.5);position:relative}
+    #plant-opening-preview .botanical-stage{height:var(--scene-height);position:sticky;top:0;overflow:hidden;background:#fff;isolation:isolate}
+    #plant-opening-preview .stage-header{position:absolute;inset:26px 34px auto;display:flex;justify-content:space-between;align-items:center;gap:20px;z-index:20;pointer-events:none;font-size:12px;line-height:1.4;color:#697279}
+    #plant-opening-preview .stage-header .place{color:#41494f;font-size:14px}
+    #plant-opening-preview .stage-header .chapter{padding-right:66px}
+    #plant-opening-preview .plant{position:absolute;width:27%;height:53%;left:50%;top:50%;margin:0;transform:translate(-50%,-50%);transform-origin:center;will-change:transform,opacity,filter;pointer-events:none;z-index:2}
+    #plant-opening-preview .plant img{width:100%;height:100%;display:block;object-fit:contain;user-select:none;-webkit-user-drag:none;filter:url(#plant-sticker-edge)}
+    #plant-opening-preview .plant[data-plant="pine"]{left:17%;top:39%;transform:translate(-50%,-50%) rotate(-18deg) scale(.85)}
+    #plant-opening-preview .plant[data-plant="fern"]{left:48%;top:78%;transform:translate(-50%,-50%) rotate(13deg) scale(.72)}
+    #plant-opening-preview .plant[data-plant="laurel"]{left:83%;top:42%;transform:translate(-50%,-50%) rotate(15deg) scale(.84)}
+    #plant-opening-preview .plant-name{position:absolute;font-family:PreviewGridnik,monospace;font-size:14px;line-height:1.25;color:#596269;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;z-index:5;opacity:0;visibility:hidden}
+    #plant-opening-preview .hero-copy{position:absolute;left:50%;top:40%;width:58%;transform:translate(-50%,-50%);text-align:center;z-index:8;pointer-events:none}
+    #plant-opening-preview .hero-copy h1{font-family:PreviewGridnik,monospace;font-weight:400;font-size:clamp(38px,6.6vw,70px);line-height:1.04;letter-spacing:-.035em;margin:0;color:#343b40}
+    #plant-opening-preview .hero-copy p{font-size:14px;line-height:1.65;max-width:330px;margin:22px auto 0;color:#6d767c}
+    #plant-opening-preview .intro-question,#plant-opening-preview .closing-question{position:absolute;left:48%;top:31%;width:48%;transform:translate(-50%,-50%);text-align:center;z-index:8;opacity:0;visibility:hidden;pointer-events:none}
+    #plant-opening-preview .intro-question h2,#plant-opening-preview .closing-question h2{font:400 35px/1.2 PreviewGridnik,monospace;margin:0;letter-spacing:-.025em}
+    #plant-opening-preview .intro-question p,#plant-opening-preview .closing-question p{font-size:13px;line-height:1.65;color:#707980;max-width:280px;margin:14px auto 0}
+    #plant-opening-preview .plant-story{position:absolute;z-index:10;width:33%;max-width:330px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-50%);padding:17px 20px;background:rgba(255,255,255,.84);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+    #plant-opening-preview .pine-story{left:55%;top:48%;width:34%}
+    #plant-opening-preview .fern-story{left:9%;top:55%;width:32%}
+    #plant-opening-preview .laurel-story{left:14%;top:53%;width:35%}
+    #plant-opening-preview .plant-story .aside{font:400 20px/1.3 PreviewGridnik,monospace;color:#6f7b7d;margin:0 0 13px}
+    #plant-opening-preview .plant-story h2{font:400 28px/1.15 PreviewInter,Arial,sans-serif;letter-spacing:-.055em;margin:0;color:#343b40}
+    #plant-opening-preview .plant-story .latin{font:italic 12px/1.5 PreviewInter,Arial,sans-serif;color:#7a8389;margin:7px 0 18px}
+    #plant-opening-preview .plant-story .description{font-size:14px;line-height:1.75;margin:0;color:#566168}
+    #plant-opening-preview .accessible-copy{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:600px){
+      #plant-opening-preview{--scene-height:680px}
+      #plant-opening-preview .stage-header{inset:22px 22px auto;font-size:11px}
+      #plant-opening-preview .stage-header .chapter{display:none}
+      #plant-opening-preview .hero-copy{top:29%;width:89%}
+      #plant-opening-preview .hero-copy h1{font-size:clamp(40px,9.8vw,58px);line-height:1.06}
+      #plant-opening-preview .hero-copy p{font-size:12px;line-height:1.65;max-width:240px;margin-top:17px}
+      #plant-opening-preview .plant{width:42%;height:39%}
+      #plant-opening-preview .plant[data-plant="pine"]{left:18%;top:58%;transform:translate(-50%,-50%) rotate(-17deg) scale(.80)}
+      #plant-opening-preview .plant[data-plant="fern"]{left:51%;top:78%;transform:translate(-50%,-50%) rotate(10deg) scale(.76)}
+      #plant-opening-preview .plant[data-plant="laurel"]{left:83%;top:60%;transform:translate(-50%,-50%) rotate(14deg) scale(.83)}
+      #plant-opening-preview .plant-name{font-size:12px}
+      #plant-opening-preview .intro-question,#plant-opening-preview .closing-question{left:50%;top:23%;width:85%}
+      #plant-opening-preview .intro-question h2,#plant-opening-preview .closing-question h2{font-size:28px}
+      #plant-opening-preview .intro-question p,#plant-opening-preview .closing-question p{font-size:12px;max-width:240px}
+      #plant-opening-preview .plant-story{left:10%;top:73%;width:80%;max-width:none;padding:14px 12px}
+      #plant-opening-preview .fern-story{left:8%;top:74%;width:84%}
+      #plant-opening-preview .laurel-story{left:11%;top:73%;width:80%}
+      #plant-opening-preview .plant-story .aside{font-size:19px;margin-bottom:10px}
+      #plant-opening-preview .plant-story h2{font-size:28px}
+      #plant-opening-preview .plant-story .latin{margin:5px 0 12px}
+      #plant-opening-preview .plant-story .description{font-size:13px;line-height:1.65}
+    }
+  </style>
+  <section class="opening-scroll" role="region" aria-label="向下捲動，依序觀看三種植物的介紹">
+    <div class="scroll-track">
+      <div class="botanical-stage">
+        <header class="stage-header"><span class="place">Minnewaska</span><span class="chapter">A landscape, read through plants</span></header>
+        <figure class="plant" data-plant="pine"><img src="__PINE__" alt="鬆散水彩筆觸的 pitch pine 枝條與松果" draggable="false"></figure>
+        <figure class="plant" data-plant="fern"><img src="__FERN__" alt="淡綠色 cinnamon fern 葉片與棕色孢子葉的水彩插畫" draggable="false"></figure>
+        <figure class="plant" data-plant="laurel"><img src="__LAUREL__" alt="帶有粉紅小花的 mountain laurel 水彩枝條" draggable="false"></figure>
+        <span class="plant-name" data-label="pine" aria-hidden="true">Pitch pine</span>
+        <span class="plant-name" data-label="fern" aria-hidden="true">Cinnamon fern</span>
+        <span class="plant-name" data-label="laurel" aria-hidden="true">Mountain laurel</span>
+        <div class="hero-copy"><h1>Where Could<br>They Grow?</h1><p>Terrain, Light, and Plant Habitats<br>in Minnewaska</p></div>
+        <div class="intro-question" aria-hidden="true"><h2>How do canopy and soil change what sunlight tells us about these plants?</h2><p>Compare growing-condition evidence at selected places in Minnewaska: supporting clues, possible limits, and what remains unknown.</p></div>
+        <article class="plant-story pine-story" aria-hidden="true"><p class="aside">A place in the sun.</p><h2>Pitch pine</h2><p class="latin">Pinus rigida</p><p class="description">This pine favors full sun and tolerates rocky, nutrient-poor ground.</p><p class="map-cue"><span>What we’ll look for</span>Open canopy, with rock and soil clues.</p></article>
+        <article class="plant-story fern-story" aria-hidden="true"><p class="aside">Follow the damp ground.</p><h2>Cinnamon fern</h2><p class="latin">Osmundastrum cinnamomeum</p><p class="description">Moist to wet soil matters. This fern often grows in partial or full shade.</p><p class="map-cue"><span>What we’ll look for</span>Canopy and drainage clues. Small damp hollows may escape our maps.</p></article>
+        <article class="plant-story laurel-story" aria-hidden="true"><p class="aside">More beneath the flowers.</p><h2>Mountain laurel</h2><p class="latin">Kalmia latifolia</p><p class="description">Acidic, well-drained soil matters. This shrub tolerates a broad range of light.</p><p class="map-cue"><span>What we’ll look for</span>Soil acidity and drainage, alongside light.</p></article>
+        <div class="closing-question" aria-hidden="true"><h2>First, follow a ridge.<br>Then compare two places.</h2><p>Watch what changes as tree cover and soil enter the picture.</p></div>
+        <span class="accessible-copy scene-announcement" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+  <script>
+  (()=>{
+    const root=document.getElementById('plant-opening-preview');
+    const scroller=root.querySelector('.opening-scroll');
+    const stage=root.querySelector('.botanical-stage');
+    const plants=Array.from(root.querySelectorAll('.plant'));
+    const labels=Array.from(root.querySelectorAll('.plant-name'));
+    const hero=root.querySelector('.hero-copy');
+    const intro=root.querySelector('.intro-question');
+    const ending=root.querySelector('.closing-question');
+    const stories=Array.from(root.querySelectorAll('.plant-story'));
+    const announcement=root.querySelector('.scene-announcement');
+    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const design={zoom:1.34,faded:0.20};
+    const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+    const smooth=v=>{v=clamp(v);return v*v*(3-2*v);};
+    const between=(p,a,b)=>smooth((p-a)/(b-a));
+    const envelope=(p,a,b,c,d)=>between(p,a,b)*(1-between(p,c,d));
+    const blend=(a,b,t)=>a.map((value,i)=>value+(b[i]-value)*t);
+    let queued=false,saveTimer=null,restoring=false,lastScene='',currentP=0;
+    // Poses are x %, y %, scale, rotation, opacity. A composed scatter, not a random layout on every visit.
+    const desktopBase=[[17,39,.85,-18,1],[48,78,.72,13,1],[83,42,.84,15,1]];
+    const mobileBase=[[18,58,.80,-17,1],[51,78,.76,10,1],[83,60,.83,14,1]];
+    const desktopOverview=[[19,39,.94,-15,1],[47,74,.88,9,1],[81,43,.91,12,1]];
+    const mobileOverview=[[20,49,.87,-16,1],[49,76,.82,9,1],[82,49,.86,13,1]];
+    function show(node,amount,dy=0){
+      node.style.opacity=amount.toFixed(3);
+      node.style.visibility=amount>.015?'visible':'hidden';
+      node.setAttribute('aria-hidden',amount>.5?'false':'true');
+      if(node.classList.contains('plant-story'))node.style.transform=`translateY(calc(-50% + ${dy}px))`;
+    }
+    function render(){
+      queued=false;
+      const max=Math.max(1,scroller.scrollHeight-scroller.clientHeight);
+      const p=clamp(scroller.scrollTop/max);currentP=p;
+      const mobile=stage.clientWidth<601;
+      const base=mobile?mobileBase:desktopBase;
+      const overview=mobile?mobileOverview:desktopOverview;
+      const f=design.faded,z=design.zoom;
+      const focuses=mobile?[
+        [[48,35,z,-7,1],[13,25,.43,12,f],[86,28,.43,17,f]],
+        [[13,23,.43,-18,f],[53,35,z,-6,1],[86,26,.43,14,f]],
+        [[13,24,.43,-16,f],[85,27,.44,8,f],[50,35,z,8,1]]
+      ]:[
+        [[28,49,z,-8,1],[73,79,.62,14,f],[85,24,.60,16,f]],
+        [[18,25,.64,-16,f],[65,49,z,-6,1],[87,25,.58,15,f]],
+        [[17,24,.64,-16,f],[33,80,.64,9,f],[74,48,z,8,1]]
+      ];
+      const frames=[{p:0,pose:base},{p:.18,pose:overview},{p:.28,pose:focuses[0]},{p:.40,pose:focuses[0]},{p:.52,pose:focuses[1]},{p:.63,pose:focuses[1]},{p:.75,pose:focuses[2]},{p:.87,pose:focuses[2]},{p:1,pose:overview}];
+      let index=0;while(index<frames.length-2&&p>frames[index+1].p)index++;
+      const a=frames[index],b=frames[index+1],mix=smooth((p-a.p)/(b.p-a.p));
+      const pose=reduced.matches?(mix<.5?a.pose:b.pose):a.pose.map((values,i)=>blend(values,b.pose[i],mix));
+      const labelAlpha=envelope(p,.10,.17,.20,.26)+between(p,.94,1);
+      plants.forEach((el,i)=>{
+        const [x,y,s,r,o]=pose[i];
+        el.style.left=x+'%';el.style.top=y+'%';
+        el.style.transform=`translate(-50%,-50%) rotate(${r}deg) scale(${s})`;
+        el.style.opacity=o.toFixed(3);el.style.filter=`saturate(${.25+.75*o})`;
+        el.style.zIndex=o>.7?'4':'2';
+        const [lx,ly]=overview[i];
+        labels[i].style.left=lx+'%';
+        labels[i].style.top=(ly+(mobile?16:21))+'%';
+        labels[i].style.opacity=clamp(labelAlpha).toFixed(3);
+        labels[i].style.visibility=labelAlpha>.015?'visible':'hidden';
+      });
+      const heroAlpha=1-between(p,.035,.14);
+      show(hero,heroAlpha);hero.style.transform=`translate(-50%,calc(-50% - ${reduced.matches?0:22*(1-heroAlpha)}px))`;
+      show(intro,envelope(p,.10,.17,.20,.27));
+      const weights=[envelope(p,.21,.28,.40,.48),envelope(p,.45,.52,.63,.71),envelope(p,.68,.75,.87,.95)];
+      stories.forEach((el,i)=>show(el,weights[i],reduced.matches?0:10*(1-weights[i])));
+      show(ending,between(p,.93,1));
+      const scene=p<.24?'Meet the landscape':p<.46?'Pitch pine':p<.69?'Cinnamon fern':p<.94?'Mountain laurel':'Three plants, one landscape';
+      if(scene!==lastScene){lastScene=scene;announcement.textContent=scene;}
+    }
+    function requestRender(){if(!queued){queued=true;requestAnimationFrame(render);}}
+    function save(){
+      if(restoring||!window.openai?.setWidgetState)return;
+      window.openai.setWidgetState({modelContent:{preview:'Where Could They Grow? opening',activeScene:lastScene},privateContent:{scrollProgress:currentP,zoom:design.zoom,faded:design.faded}}).catch(()=>{});
+    }
+    function restore(saved){
+      const data=saved?.privateContent;if(!data)return;
+      restoring=true;
+      if(Number.isFinite(data.zoom))design.zoom=clamp(data.zoom,1.1,1.6);
+      if(Number.isFinite(data.faded))design.faded=clamp(data.faded,.08,.4);
+      if(Number.isFinite(data.scrollProgress))scroller.scrollTop=clamp(data.scrollProgress)*(scroller.scrollHeight-scroller.clientHeight);
+      render();requestAnimationFrame(()=>requestAnimationFrame(()=>{restoring=false;}));
+    }
+    scroller.addEventListener('scroll',()=>{requestRender();if(!restoring){clearTimeout(saveTimer);saveTimer=setTimeout(save,250);}},{passive:true});
+    new ResizeObserver(requestRender).observe(stage);
+    reduced.addEventListener('change',requestRender);
+    window.addEventListener('openai:set_globals',event=>restore(event.detail?.globals?.widgetState));
+    render();restore(window.openai?.widgetState);
+    if(globalThis.Tweak){
+      const tweak=new Tweak({container:root,onChange:()=>{render();save();}});
+      tweak.addSlider(design,'zoom',{label:'聚焦植物放大倍率',min:1.1,max:1.6,step:.02});
+      tweak.addSlider(design,'faded',{label:'其他植物保留濃度',min:.08,max:.4,step:.02});
+    }
+  })();
+  </script>
+</div>

@@ -1,0 +1,410 @@
+{
+  "scope": "Interpretation of illustrative A/B cells; not a suitability model or planting recommendation.",
+  "sites": [
+    {
+      "id": "A",
+      "longitude": -74.2378663618687,
+      "latitude": 41.72941679152082,
+      "row": 183,
+      "column": 454,
+      "elevation_m": 504.7840576171875,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 0,
+      "slope_deg": 8.629700660705566,
+      "aspect_grid_deg": 350.47088623046875,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest cell to AOI grid centroid among nonwater/nondeveloped NLCD2016 cells with canopy <=30% and daily hours >= AOI valid-land median; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false,
+      "coordinate": [
+        -74.2378663618687,
+        41.72941679152082
+      ],
+      "source_polygon": "392847277"
+    },
+    {
+      "id": "B",
+      "longitude": -74.23567662569505,
+      "latitude": 41.73156392639256,
+      "row": 175,
+      "column": 460,
+      "elevation_m": 479.9594421386719,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 80,
+      "slope_deg": 9.448644638061523,
+      "aspect_grid_deg": 341.7895202636719,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest valid-land cell at least 300 m from A, with canopy >=80% and potential sunlight within 0.2 hours of A; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false,
+      "distance_from_a_m": 300.0,
+      "coordinate": [
+        -74.23567662569505,
+        41.73156392639256
+      ],
+      "source_polygon": "392847277"
+    }
+  ],
+  "shared_soil_unit": {
+    "mukey": "295533",
+    "symbol": "RXC",
+    "name": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+    "components": [
+      {
+        "name": "Rock outcrop",
+        "percent": 45.0,
+        "cokey": "28295314",
+        "drainage": null,
+        "mineral_ph_range": null,
+        "horizons": []
+      },
+      {
+        "name": "Arnot",
+        "percent": 35.0,
+        "cokey": "28295312",
+        "drainage": "Somewhat excessively drained",
+        "mineral_ph_range": [
+          5.0,
+          5.3
+        ],
+        "horizons": [
+          {
+            "mukey": "295533",
+            "cokey": "28295312",
+            "chkey": "84969218",
+            "hzname": "Oe",
+            "hzdept_r": "0",
+            "hzdepb_r": "2",
+            "ph1to1h2o_r": "4.8",
+            "awc_r": "0.23",
+            "sandtotal_r": null,
+            "silttotal_r": null,
+            "claytotal_r": null,
+            "om_r": "80"
+          },
+          {
+            "mukey": "295533",
+            "cokey": "28295312",
+            "chkey": "84969215",
+            "hzname": "A",
+            "hzdept_r": "2",
+            "hzdepb_r": "8",
+            "ph1to1h2o_r": "5.3",
+            "awc_r": "0.15",
+            "sandtotal_r": "30",
+            "silttotal_r": "56",
+            "claytotal_r": "14",
+            "om_r": "11"
+          },
+          {
+            "mukey": "295533",
+            "cokey": "28295312",
+            "chkey": "84969217",
+            "hzname": "Bw1",
+            "hzdept_r": "8",
+            "hzdepb_r": "30",
+            "ph1to1h2o_r": "5",
+            "awc_r": "0.14",
+            "sandtotal_r": "34",
+            "silttotal_r": "54",
+            "claytotal_r": "12",
+            "om_r": "3"
+          }
+        ]
+      },
+      {
+        "name": "Lordstown",
+        "percent": 10.0,
+        "cokey": "28295313",
+        "drainage": "Well drained",
+        "mineral_ph_range": [
+          5.0,
+          5.5
+        ],
+        "horizons": [
+          {
+            "mukey": "295533",
+            "cokey": "28295313",
+            "chkey": "84969220",
+            "hzname": "Bw1",
+            "hzdept_r": "18",
+            "hzdepb_r": "43",
+            "ph1to1h2o_r": "5",
+            "awc_r": "0.17",
+            "sandtotal_r": "34",
+            "silttotal_r": "54",
+            "claytotal_r": "12",
+            "om_r": "3"
+          },
+          {
+            "mukey": "295533",
+            "cokey": "28295313",
+            "chkey": "84969219",
+            "hzname": "Ap",
+            "hzdept_r": "0",
+            "hzdepb_r": "18",
+            "ph1to1h2o_r": "5.5",
+            "awc_r": "0.18",
+            "sandtotal_r": "30",
+            "silttotal_r": "56",
+            "claytotal_r": "14",
+            "om_r": "5"
+          }
+        ]
+      },
+      {
+        "name": "Wurtsboro",
+        "percent": 5.0,
+        "cokey": "28295310",
+        "drainage": "Moderately well drained",
+        "mineral_ph_range": [
+          4.6,
+          4.6
+        ],
+        "horizons": [
+          {
+            "mukey": "295533",
+            "cokey": "28295310",
+            "chkey": "84969208",
+            "hzname": "H1",
+            "hzdept_r": "0",
+            "hzdepb_r": "15",
+            "ph1to1h2o_r": "4.6",
+            "awc_r": "0.13",
+            "sandtotal_r": "45",
+            "silttotal_r": "43",
+            "claytotal_r": "12",
+            "om_r": "4"
+          },
+          {
+            "mukey": "295533",
+            "cokey": "28295310",
+            "chkey": "84969209",
+            "hzname": "H2",
+            "hzdept_r": "15",
+            "hzdepb_r": "48",
+            "ph1to1h2o_r": "4.6",
+            "awc_r": "0.12",
+            "sandtotal_r": "66.9",
+            "silttotal_r": "23.1",
+            "claytotal_r": "10",
+            "om_r": "1.5"
+          }
+        ]
+      },
+      {
+        "name": "Tuller",
+        "percent": 5.0,
+        "cokey": "28295311",
+        "drainage": "Somewhat poorly drained",
+        "mineral_ph_range": [
+          4.8,
+          5.0
+        ],
+        "horizons": [
+          {
+            "mukey": "295533",
+            "cokey": "28295311",
+            "chkey": "84969211",
+            "hzname": "H1",
+            "hzdept_r": "0",
+            "hzdepb_r": "18",
+            "ph1to1h2o_r": "4.8",
+            "awc_r": "0.09",
+            "sandtotal_r": "30.4",
+            "silttotal_r": "55.6",
+            "claytotal_r": "14",
+            "om_r": "5"
+          },
+          {
+            "mukey": "295533",
+            "cokey": "28295311",
+            "chkey": "84969212",
+            "hzname": "H2",
+            "hzdept_r": "18",
+            "hzdepb_r": "46",
+            "ph1to1h2o_r": "5",
+            "awc_r": "0.08",
+            "sandtotal_r": "63.8",
+            "silttotal_r": "26.2",
+            "claytotal_r": "10",
+            "om_r": "1.5"
+          }
+        ]
+      }
+    ],
+    "source_polygon": "392847277"
+  },
+  "canopy_patches": [
+    {
+      "id": "nw",
+      "name": "Northwest",
+      "coordinate": [
+        -74.2420244494291,
+        41.71323166953213
+      ],
+      "cells": 33,
+      "canopy_median": 78.0,
+      "canopy_range": [
+        70,
+        88
+      ],
+      "sun_median": 11.166666984558105
+    },
+    {
+      "id": "se",
+      "name": "Southeast",
+      "coordinate": [
+        -74.23950983666427,
+        41.7124044227678
+      ],
+      "cells": 50,
+      "canopy_median": 84.0,
+      "canopy_range": [
+        74,
+        90
+      ],
+      "sun_median": 13.0
+    }
+  ],
+  "status_meanings": {
+    "support": "A mapped clue consistent with a documented plant requirement.",
+    "limit": "A possible conflict, not a rejection.",
+    "unknown": "Evidence does not resolve the local condition."
+  },
+  "plant_sources": {
+    "pine": "https://plants.ces.ncsu.edu/plants/pinus-rigida/",
+    "fern": "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/",
+    "laurel": "https://plants.ces.ncsu.edu/plants/kalmia-latifolia/"
+  },
+  "input_sha256": {
+    "final_maps/habitat_story/metadata.json": "4ff9c7a7b517874173cd3256ed5bad8cbc7d6628d717d3e754deab971faf3c03",
+    "final_maps/narrative_ridge/slope-patches.geojson": "803e57c7504cee49a7aacca9bd03cfb36cf587df7a4153601b590961d83ae609"
+  },
+  "limits": [
+    "Potential terrain sunlight for 15 May 2025, not measured understory light.",
+    "0%/80% cover describes 30 m cells, not exact planting spots.",
+    "Soil component shares do not locate Arnot at either sample.",
+    "The model does not measure root-zone moisture, establishment, competition, or disturbance history.",
+    "Method may be repeated with local data; these numerical results and judgments are not transferable thresholds."
+  ],
+  "display_outline": {
+    "method": "QGIS Chaikin smoothing, 2 iterations, offset 0.15 in EPSG:32618",
+    "boundary_displacement_m": {
+      "nw": 6.364,
+      "se": 7.488
+    },
+    "note": "Display only. Original 30 m cells and their statistics are unchanged; outlines do not map individual crowns."
+  },
+  "color_display": {
+    "canopy_overlay": {
+      "path": "final-story/canopy-color.png",
+      "coordinates": [
+        [
+          -74.40257888908764,
+          41.77996830300742
+        ],
+        [
+          -74.1934510909446,
+          41.77996830300742
+        ],
+        [
+          -74.1934510909446,
+          41.645180733289386
+        ],
+        [
+          -74.40257888908764,
+          41.645180733289386
+        ]
+      ]
+    },
+    "stops": {
+      "0": "#efd08b",
+      "50": "#b9d9c4",
+      "100": "#4b998a"
+    },
+    "source_sha256": "bcc1e3ae9359a8435b96ac58a4497b2b191ba4f4543e5f3ebb5cf4bd06cf47b6",
+    "smoothing_m": 9,
+    "note": "Continuous crown-area fraction, not suitability or understory sunlight. Original values are unchanged.",
+    "superseded_by": "map_detail.cover_bands"
+  },
+  "map_detail": {
+    "cover_bands": {
+      "path": "final-story/canopy-bands-interpolated.geojson",
+      "ranges": [
+        [
+          0,
+          24
+        ],
+        [
+          25,
+          49
+        ],
+        [
+          50,
+          74
+        ],
+        [
+          75,
+          100
+        ]
+      ],
+      "colors": [
+        "#edd29a",
+        "#d6e1b7",
+        "#b3d0bc",
+        "#72aa9a"
+      ],
+      "features": 4,
+      "class_cells": [
+        30185,
+        19250,
+        77336,
+        157773
+      ],
+      "boundary_method": "GDAL polygon isobands at 25, 50 and 75 percent, linearly interpolated between original 30 m sample centers; no Gaussian blur.",
+      "class_cells_origin": "Original integer 30 m source grid, before display interpolation"
+    },
+    "contours": {
+      "path": "final-story/terrain-contours.geojson",
+      "interval_m": 10,
+      "index_interval_m": 50,
+      "features": 723,
+      "simplification_m": 1
+    },
+    "inputs": {
+      "data/canopy_2025_30m.tif": "bcc1e3ae9359a8435b96ac58a4497b2b191ba4f4543e5f3ebb5cf4bd06cf47b6",
+      "data/dem_30m_context.tif": "3e17c5f9e6c9bbd0d927aeab53918685a7f5d72def5839921b550220bf80d7d4"
+    },
+    "limits": [
+      "Source resolution is 30 m; boundaries do not identify individual trees.",
+      "Cover intervals are cartographic reading bins, not ecological thresholds.",
+      "Terrain shading describes landform, not the solar analysis.",
+      "Sample values and analytical rasters remain unchanged."
+    ],
+    "sample_checks": [
+      {
+        "id": "A",
+        "source_cover_percent": 0,
+        "display_band": 0
+      },
+      {
+        "id": "B",
+        "source_cover_percent": 80,
+        "display_band": 3
+      }
+    ]
+  }
+}

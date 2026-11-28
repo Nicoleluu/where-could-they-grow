@@ -1,0 +1,40 @@
+{
+  "dem_overlap_max_abs_m": 1.52587890625e-05,
+  "full_aoi_time_step_10_vs_5_minutes_hours": {
+    "max": 0.1666666666667158,
+    "p95": 0.16666666666662877,
+    "mean": 0.06376575270765908,
+    "changed_fraction": 0.6691226798727704
+  },
+  "full_aoi_horizon_radius_10_vs_20_km_hours": {
+    "max": 0.16666666666666607,
+    "p95": 0.16666666666666607,
+    "mean": 0.0156151440726872,
+    "changed_fraction": 0.09369086443612352
+  },
+  "full_aoi_original_extent_vs_extended_20km_hours": {
+    "max": 0.33333333333333215,
+    "p95": 0.16666666666666607,
+    "mean": 0.023754881829528444,
+    "changed_fraction": 0.13701332689133147
+  },
+  "sample256_azimuth_2p5_vs_1p25_degrees_hours": {
+    "max": 0.16666666666666607,
+    "p95": 0.0,
+    "mean": 0.0013020833333333287,
+    "changed_fraction": 0.0078125
+  },
+  "spa_vs_independent_ephemeris_daylight_max_elevation_diff_deg": 0.007738962728172538,
+  "spa_vs_independent_ephemeris_daylight_max_azimuth_diff_deg": 0.018372615230163092,
+  "exact_azimuth_python_rays_448_checks": {
+    "horizon_diff_deg_max": 0.22592965092700804,
+    "horizon_diff_deg_p95": 0.059472224126709515,
+    "sun_above_terrain_agreement_fraction": 1.0,
+    "ray_step_15_vs7p5m_horizon_diff_deg_max": 1.1070639192006269,
+    "ray_step_15_vs7p5m_horizon_diff_deg_p95": 0.11291576659166705,
+    "ray_step_15_vs7p5m_sun_visibility_agreement_fraction": 1.0
+  },
+  "synthetic_flat_equinox_hours": 12.0,
+  "hours_bounded_by_daylight": true,
+  "larger_horizon_never_increases_sun_hours": true
+}

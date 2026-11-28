@@ -1,0 +1,16 @@
+{
+  "observer": [
+    -74.2420244494291,
+    41.71323166953213
+  ],
+  "observer_elevation": 495.1724853515625,
+  "sun_elevation_deg": 6.05032,
+  "sun_azimuth_deg": 290.26942,
+  "horizon_deg": 12.540103954393828,
+  "obstruction_distance_m": 360,
+  "obstruction_elevation_m": 575.2571411132812,
+  "obstruction_coordinate": [
+    -74.24608385684454,
+    41.714354890010185
+  ]
+}

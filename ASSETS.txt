@@ -1,0 +1,17 @@
+Opening preview — 28 November 2026
+
+Current direction: white space, loose light watercolor, asymmetrical scattered plants. The reference is the user's Feral Atlas screenshot, especially its frog and bird. The original detailed botanical illustrations are superseded by the watercolor assets.
+
+Images: produced with the built-in image_gen tool as transparent illustrations for a visual prototype, not as botanical identification plates. Original generations are preserved alongside WebP copies resized for the preview without changing their artwork.
+
+Shared generation brief: Match the reference frog and bird's casual watercolor sketch quality: loose translucent washes, simplified irregular shapes, fresh spring greens, imperfect pencil touches, and air between leaves. One isolated plant cutting, transparent background, no animal characters, labels, backdrop, or shadow.
+Pitch pine: slender crooked twig, three small airy tufts of needles, one simple warm-brown cone.
+Cinnamon fern: two bending light-green fronds and one slender cinnamon-brown fertile frond, separated brushed leaflets.
+Mountain laurel: airy sprig, simple oval leaves, five pale-pink cup-shaped flowers, pink buds, slender crooked twig.
+
+Display font: Foundry Gridnik W03 Regular, as used by the requested reference https://feralatlas.supdigital.org/ . Source: https://feralatlas.supdigital.org/fonts/Foundry%20Gridnik%20W03%20Regular.ttf . Included here for the local requested visual preview; production webfont licensing has not been verified.
+Body font: Inter regular, reused from assignment_4/fonts/inter-latin-400-normal.woff2 .
+
+Interaction: native scrolling within the preview. Hero, overview, pitch pine, cinnamon fern, mountain laurel, and overview outro. Scrolling controls position, scale, opacity and saturation. Three separate text elements have distinct desktop placements. Reduced-motion mode uses discrete poses. Mobile uses a dedicated composition with text beneath the focused plant.
+
+This preview covers only the opening and plant introductions. It contains no GIS analysis results or suitability scores.

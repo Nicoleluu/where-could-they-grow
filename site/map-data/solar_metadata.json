@@ -1,0 +1,884 @@
+{
+  "date": "2025-05-15",
+  "timezone": "America/New_York",
+  "utc_offset": "-04:00",
+  "status": "numerically checked terrain-only model; not field validated",
+  "crs": "EPSG:32618",
+  "transform": [
+    30.0,
+    0.0,
+    549750.0,
+    0.0,
+    -30.0,
+    4625520.0
+  ],
+  "width": 576,
+  "height": 494,
+  "study_cell_count": 24837,
+  "cell_size_m": 30,
+  "center": {
+    "lat": 41.729807660971524,
+    "lon": -74.24138293756566,
+    "elevation_m": 430.9165954589844
+  },
+  "daily_raster": "potential_direct_sun_hours_2025-05-15.tif",
+  "daily_hours_quantiles": {
+    "min": 9.166666666666668,
+    "p10": 12.333333333333323,
+    "median": 13.833333333333318,
+    "p90": 14.499999999999982,
+    "max": 14.499999999999982
+  },
+  "daily_hours_mean": 13.633020627826749,
+  "categories": {
+    "0": "outside study area / nodata",
+    "1": "direct sun reaches the terrain surface",
+    "2": "blocked by terrain, while surface faces sun",
+    "3": "surface faces away from sun",
+    "4": "sun below geometric horizon"
+  },
+  "snapshots": [
+    {
+      "local_time": "2025-05-15T05:00:00-04:00",
+      "utc_time": "2025-05-15T09:00:00+00:00",
+      "label": "05:00 EDT",
+      "raster": "sun_state_2025-05-15_0500_EDT.tif",
+      "sun_azimuth_deg": 56.97178,
+      "sun_geometric_elevation_deg": -6.81241,
+      "grid_sun_azimuth_deg": 56.46758,
+      "fractions": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 1.0
+      },
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 24837
+      }
+    },
+    {
+      "local_time": "2025-05-15T05:30:00-04:00",
+      "utc_time": "2025-05-15T09:30:00+00:00",
+      "label": "05:30 EDT",
+      "raster": "sun_state_2025-05-15_0530_EDT.tif",
+      "sun_azimuth_deg": 62.18247,
+      "sun_geometric_elevation_deg": -1.98292,
+      "grid_sun_azimuth_deg": 61.67827,
+      "fractions": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 1.0
+      },
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 24837
+      }
+    },
+    {
+      "local_time": "2025-05-15T06:00:00-04:00",
+      "utc_time": "2025-05-15T10:00:00+00:00",
+      "label": "06:00 EDT",
+      "raster": "sun_state_2025-05-15_0600_EDT.tif",
+      "sun_azimuth_deg": 67.15205,
+      "sun_geometric_elevation_deg": 3.07854,
+      "grid_sun_azimuth_deg": 66.64785,
+      "fractions": {
+        "1": 0.789266,
+        "2": 0.110319,
+        "3": 0.100415,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 19603,
+        "2": 2740,
+        "3": 2494,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T06:30:00-04:00",
+      "utc_time": "2025-05-15T10:30:00+00:00",
+      "label": "06:30 EDT",
+      "raster": "sun_state_2025-05-15_0630_EDT.tif",
+      "sun_azimuth_deg": 71.94907,
+      "sun_geometric_elevation_deg": 8.32511,
+      "grid_sun_azimuth_deg": 71.44487,
+      "fractions": {
+        "1": 0.928292,
+        "2": 0.038169,
+        "3": 0.033539,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 23056,
+        "2": 948,
+        "3": 833,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T07:00:00-04:00",
+      "utc_time": "2025-05-15T11:00:00+00:00",
+      "label": "07:00 EDT",
+      "raster": "sun_state_2025-05-15_0700_EDT.tif",
+      "sun_azimuth_deg": 76.64616,
+      "sun_geometric_elevation_deg": 13.7152,
+      "grid_sun_azimuth_deg": 76.14196,
+      "fractions": {
+        "1": 0.964086,
+        "2": 0.018923,
+        "3": 0.016991,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 23945,
+        "2": 470,
+        "3": 422,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T07:30:00-04:00",
+      "utc_time": "2025-05-15T11:30:00+00:00",
+      "label": "07:30 EDT",
+      "raster": "sun_state_2025-05-15_0730_EDT.tif",
+      "sun_azimuth_deg": 81.32204,
+      "sun_geometric_elevation_deg": 19.21078,
+      "grid_sun_azimuth_deg": 80.81784,
+      "fractions": {
+        "1": 0.981439,
+        "2": 0.009663,
+        "3": 0.008898,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24376,
+        "2": 240,
+        "3": 221,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T08:00:00-04:00",
+      "utc_time": "2025-05-15T12:00:00+00:00",
+      "label": "08:00 EDT",
+      "raster": "sun_state_2025-05-15_0800_EDT.tif",
+      "sun_azimuth_deg": 86.06553,
+      "sun_geometric_elevation_deg": 24.77546,
+      "grid_sun_azimuth_deg": 85.56133,
+      "fractions": {
+        "1": 0.990216,
+        "2": 0.005315,
+        "3": 0.004469,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24594,
+        "2": 132,
+        "3": 111,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T08:30:00-04:00",
+      "utc_time": "2025-05-15T12:30:00+00:00",
+      "label": "08:30 EDT",
+      "raster": "sun_state_2025-05-15_0830_EDT.tif",
+      "sun_azimuth_deg": 90.98193,
+      "sun_geometric_elevation_deg": 30.37206,
+      "grid_sun_azimuth_deg": 90.47773,
+      "fractions": {
+        "1": 0.99533,
+        "2": 0.002698,
+        "3": 0.001973,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24721,
+        "2": 67,
+        "3": 49,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T09:00:00-04:00",
+      "utc_time": "2025-05-15T13:00:00+00:00",
+      "label": "09:00 EDT",
+      "raster": "sun_state_2025-05-15_0900_EDT.tif",
+      "sun_azimuth_deg": 96.20274,
+      "sun_geometric_elevation_deg": 35.95958,
+      "grid_sun_azimuth_deg": 95.69854,
+      "fractions": {
+        "1": 0.998269,
+        "2": 0.001208,
+        "3": 0.000523,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24794,
+        "2": 30,
+        "3": 13,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T09:30:00-04:00",
+      "utc_time": "2025-05-15T13:30:00+00:00",
+      "label": "09:30 EDT",
+      "raster": "sun_state_2025-05-15_0930_EDT.tif",
+      "sun_azimuth_deg": 101.90041,
+      "sun_geometric_elevation_deg": 41.48867,
+      "grid_sun_azimuth_deg": 101.39621,
+      "fractions": {
+        "1": 0.999557,
+        "2": 0.000443,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24826,
+        "2": 11,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T10:00:00-04:00",
+      "utc_time": "2025-05-15T14:00:00+00:00",
+      "label": "10:00 EDT",
+      "raster": "sun_state_2025-05-15_1000_EDT.tif",
+      "sun_azimuth_deg": 108.3101,
+      "sun_geometric_elevation_deg": 46.8947,
+      "grid_sun_azimuth_deg": 107.80591,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T10:30:00-04:00",
+      "utc_time": "2025-05-15T14:30:00+00:00",
+      "label": "10:30 EDT",
+      "raster": "sun_state_2025-05-15_1030_EDT.tif",
+      "sun_azimuth_deg": 115.76006,
+      "sun_geometric_elevation_deg": 52.08659,
+      "grid_sun_azimuth_deg": 115.25586,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T11:00:00-04:00",
+      "utc_time": "2025-05-15T15:00:00+00:00",
+      "label": "11:00 EDT",
+      "raster": "sun_state_2025-05-15_1100_EDT.tif",
+      "sun_azimuth_deg": 124.70542,
+      "sun_geometric_elevation_deg": 56.92847,
+      "grid_sun_azimuth_deg": 124.20122,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T11:30:00-04:00",
+      "utc_time": "2025-05-15T15:30:00+00:00",
+      "label": "11:30 EDT",
+      "raster": "sun_state_2025-05-15_1130_EDT.tif",
+      "sun_azimuth_deg": 135.73353,
+      "sun_geometric_elevation_deg": 61.21232,
+      "grid_sun_azimuth_deg": 135.22933,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T12:00:00-04:00",
+      "utc_time": "2025-05-15T16:00:00+00:00",
+      "label": "12:00 EDT",
+      "raster": "sun_state_2025-05-15_1200_EDT.tif",
+      "sun_azimuth_deg": 149.4321,
+      "sun_geometric_elevation_deg": 64.62807,
+      "grid_sun_azimuth_deg": 148.9279,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T12:30:00-04:00",
+      "utc_time": "2025-05-15T16:30:00+00:00",
+      "label": "12:30 EDT",
+      "raster": "sun_state_2025-05-15_1230_EDT.tif",
+      "sun_azimuth_deg": 165.91655,
+      "sun_geometric_elevation_deg": 66.77049,
+      "grid_sun_azimuth_deg": 165.41235,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T13:00:00-04:00",
+      "utc_time": "2025-05-15T17:00:00+00:00",
+      "label": "13:00 EDT",
+      "raster": "sun_state_2025-05-15_1300_EDT.tif",
+      "sun_azimuth_deg": 184.09532,
+      "sun_geometric_elevation_deg": 67.26609,
+      "grid_sun_azimuth_deg": 183.59112,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T13:30:00-04:00",
+      "utc_time": "2025-05-15T17:30:00+00:00",
+      "label": "13:30 EDT",
+      "raster": "sun_state_2025-05-15_1330_EDT.tif",
+      "sun_azimuth_deg": 201.75556,
+      "sun_geometric_elevation_deg": 66.01061,
+      "grid_sun_azimuth_deg": 201.25136,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T14:00:00-04:00",
+      "utc_time": "2025-05-15T18:00:00+00:00",
+      "label": "14:00 EDT",
+      "raster": "sun_state_2025-05-15_1400_EDT.tif",
+      "sun_azimuth_deg": 217.05911,
+      "sun_geometric_elevation_deg": 63.25477,
+      "grid_sun_azimuth_deg": 216.55491,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T14:30:00-04:00",
+      "utc_time": "2025-05-15T18:30:00+00:00",
+      "label": "14:30 EDT",
+      "raster": "sun_state_2025-05-15_1430_EDT.tif",
+      "sun_azimuth_deg": 229.52161,
+      "sun_geometric_elevation_deg": 59.41222,
+      "grid_sun_azimuth_deg": 229.01741,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T15:00:00-04:00",
+      "utc_time": "2025-05-15T19:00:00+00:00",
+      "label": "15:00 EDT",
+      "raster": "sun_state_2025-05-15_1500_EDT.tif",
+      "sun_azimuth_deg": 239.55343,
+      "sun_geometric_elevation_deg": 54.85276,
+      "grid_sun_azimuth_deg": 239.04923,
+      "fractions": {
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24837,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T15:30:00-04:00",
+      "utc_time": "2025-05-15T19:30:00+00:00",
+      "label": "15:30 EDT",
+      "raster": "sun_state_2025-05-15_1530_EDT.tif",
+      "sun_azimuth_deg": 247.77519,
+      "sun_geometric_elevation_deg": 49.83863,
+      "grid_sun_azimuth_deg": 247.271,
+      "fractions": {
+        "1": 0.99996,
+        "2": 4e-05,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24836,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T16:00:00-04:00",
+      "utc_time": "2025-05-15T20:00:00+00:00",
+      "label": "16:00 EDT",
+      "raster": "sun_state_2025-05-15_1600_EDT.tif",
+      "sun_azimuth_deg": 254.72015,
+      "sun_geometric_elevation_deg": 44.54214,
+      "grid_sun_azimuth_deg": 254.21595,
+      "fractions": {
+        "1": 0.999718,
+        "2": 0.000121,
+        "3": 0.000161,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24830,
+        "2": 3,
+        "3": 4,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T16:30:00-04:00",
+      "utc_time": "2025-05-15T20:30:00+00:00",
+      "label": "16:30 EDT",
+      "raster": "sun_state_2025-05-15_1630_EDT.tif",
+      "sun_azimuth_deg": 260.78379,
+      "sun_geometric_elevation_deg": 39.07664,
+      "grid_sun_azimuth_deg": 260.27959,
+      "fractions": {
+        "1": 0.999114,
+        "2": 0.000242,
+        "3": 0.000644,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24815,
+        "2": 6,
+        "3": 16,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T17:00:00-04:00",
+      "utc_time": "2025-05-15T21:00:00+00:00",
+      "label": "17:00 EDT",
+      "raster": "sun_state_2025-05-15_1700_EDT.tif",
+      "sun_azimuth_deg": 266.24902,
+      "sun_geometric_elevation_deg": 33.51983,
+      "grid_sun_azimuth_deg": 265.74482,
+      "fractions": {
+        "1": 0.996215,
+        "2": 0.002214,
+        "3": 0.00157,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24743,
+        "2": 55,
+        "3": 39,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T17:30:00-04:00",
+      "utc_time": "2025-05-15T21:30:00+00:00",
+      "label": "17:30 EDT",
+      "raster": "sun_state_2025-05-15_1730_EDT.tif",
+      "sun_azimuth_deg": 271.32009,
+      "sun_geometric_elevation_deg": 27.92858,
+      "grid_sun_azimuth_deg": 270.81589,
+      "fractions": {
+        "1": 0.983613,
+        "2": 0.009099,
+        "3": 0.007288,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 24430,
+        "2": 226,
+        "3": 181,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T18:00:00-04:00",
+      "utc_time": "2025-05-15T22:00:00+00:00",
+      "label": "18:00 EDT",
+      "raster": "sun_state_2025-05-15_1800_EDT.tif",
+      "sun_azimuth_deg": 276.14916,
+      "sun_geometric_elevation_deg": 22.34795,
+      "grid_sun_azimuth_deg": 275.64496,
+      "fractions": {
+        "1": 0.956235,
+        "2": 0.01989,
+        "3": 0.023876,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 23750,
+        "2": 494,
+        "3": 593,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T18:30:00-04:00",
+      "utc_time": "2025-05-15T22:30:00+00:00",
+      "label": "18:30 EDT",
+      "raster": "sun_state_2025-05-15_1830_EDT.tif",
+      "sun_azimuth_deg": 280.85464,
+      "sun_geometric_elevation_deg": 16.81691,
+      "grid_sun_azimuth_deg": 280.35044,
+      "fractions": {
+        "1": 0.900793,
+        "2": 0.047631,
+        "3": 0.051576,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 22373,
+        "2": 1183,
+        "3": 1281,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T19:00:00-04:00",
+      "utc_time": "2025-05-15T23:00:00+00:00",
+      "label": "19:00 EDT",
+      "raster": "sun_state_2025-05-15_1900_EDT.tif",
+      "sun_azimuth_deg": 285.53353,
+      "sun_geometric_elevation_deg": 11.37205,
+      "grid_sun_azimuth_deg": 285.02933,
+      "fractions": {
+        "1": 0.783589,
+        "2": 0.098482,
+        "3": 0.117929,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 19462,
+        "2": 2446,
+        "3": 2929,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T19:30:00-04:00",
+      "utc_time": "2025-05-15T23:30:00+00:00",
+      "label": "19:30 EDT",
+      "raster": "sun_state_2025-05-15_1930_EDT.tif",
+      "sun_azimuth_deg": 290.26942,
+      "sun_geometric_elevation_deg": 6.05032,
+      "grid_sun_azimuth_deg": 289.76522,
+      "fractions": {
+        "1": 0.636107,
+        "2": 0.13951,
+        "3": 0.224383,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 15799,
+        "2": 3465,
+        "3": 5573,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T20:00:00-04:00",
+      "utc_time": "2025-05-16T00:00:00+00:00",
+      "label": "20:00 EDT",
+      "raster": "sun_state_2025-05-15_2000_EDT.tif",
+      "sun_azimuth_deg": 295.1378,
+      "sun_geometric_elevation_deg": 0.8912,
+      "grid_sun_azimuth_deg": 294.6336,
+      "fractions": {
+        "1": 0.386117,
+        "2": 0.209164,
+        "3": 0.404719,
+        "4": 0.0
+      },
+      "counts": {
+        "1": 9590,
+        "2": 5195,
+        "3": 10052,
+        "4": 0
+      }
+    },
+    {
+      "local_time": "2025-05-15T20:30:00-04:00",
+      "utc_time": "2025-05-16T00:30:00+00:00",
+      "label": "20:30 EDT",
+      "raster": "sun_state_2025-05-15_2030_EDT.tif",
+      "sun_azimuth_deg": 300.20906,
+      "sun_geometric_elevation_deg": -4.06149,
+      "grid_sun_azimuth_deg": 299.70486,
+      "fractions": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 1.0
+      },
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 24837
+      }
+    },
+    {
+      "local_time": "2025-05-15T21:00:00-04:00",
+      "utc_time": "2025-05-16T01:00:00+00:00",
+      "label": "21:00 EDT",
+      "raster": "sun_state_2025-05-15_2100_EDT.tif",
+      "sun_azimuth_deg": 305.54969,
+      "sun_geometric_elevation_deg": -8.75805,
+      "grid_sun_azimuth_deg": 305.04549,
+      "fractions": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 1.0
+      },
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 24837
+      }
+    }
+  ],
+  "sources": [
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.solarposition.spa_python.html",
+    "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.solarposition.ephemeris.html",
+    "https://midcdmz.nrel.gov/spa/"
+  ],
+  "method": {
+    "solar_position": "NREL SPA via pvlib 0.13.1, per-cell coordinates, geometric elevation, pressure=0",
+    "daily_integration": "10-minute midpoint sum over local midnight to next midnight",
+    "terrain_horizon": "144 azimuth rays at 2.5\u00b0 spacing; linear angular interpolation; 15 m bilinear ray samples on a 30 m DEM to 19.98 km; Earth curvature included; no refraction",
+    "sunlight_test": "geometric solar elevation > 0 and > terrain horizon, and slope incidence cosine > 0",
+    "azimuth_reference": "true north for sun labels; subtract UTM meridian convergence for terrain-grid directions"
+  },
+  "limitations": [
+    "Potential direct-sun duration, not measured light or solar energy.",
+    "No canopy, buildings, clouds, weather, diffuse light, or atmospheric refraction.",
+    "30 m bare-earth DEM cannot resolve small terrain features or wet microsites.",
+    "Solar date is 2025-05-15; DEM is the mixed-date USGS mosaic downloaded 2026-11-28, not a historical 2025 terrain survey.",
+    "Terrain beyond 19.98 km is omitted; 10 km versus 20 km sensitivity is checked, but it is not proof of zero effects from farther terrain.",
+    "Example-site water/developed exclusions use NLCD 2016 as a descriptive sampling filter, not a current field assessment; tree cover percent is not under-canopy light transmission.",
+    "Numerical checks are not field validation or an independent full GRASS r.sun replication.",
+    "Do not interpret these hours as species suitability or planting success."
+  ],
+  "validation": {
+    "dem_overlap_max_abs_m": 1.52587890625e-05,
+    "full_aoi_time_step_10_vs_5_minutes_hours": {
+      "max": 0.1666666666667158,
+      "p95": 0.16666666666662877,
+      "mean": 0.06376575270765908,
+      "changed_fraction": 0.6691226798727704
+    },
+    "full_aoi_horizon_radius_10_vs_20_km_hours": {
+      "max": 0.16666666666666607,
+      "p95": 0.16666666666666607,
+      "mean": 0.0156151440726872,
+      "changed_fraction": 0.09369086443612352
+    },
+    "full_aoi_original_extent_vs_extended_20km_hours": {
+      "max": 0.33333333333333215,
+      "p95": 0.16666666666666607,
+      "mean": 0.023754881829528444,
+      "changed_fraction": 0.13701332689133147
+    },
+    "sample256_azimuth_2p5_vs_1p25_degrees_hours": {
+      "max": 0.16666666666666607,
+      "p95": 0.0,
+      "mean": 0.0013020833333333287,
+      "changed_fraction": 0.0078125
+    },
+    "spa_vs_independent_ephemeris_daylight_max_elevation_diff_deg": 0.007738962728172538,
+    "spa_vs_independent_ephemeris_daylight_max_azimuth_diff_deg": 0.018372615230163092,
+    "exact_azimuth_python_rays_448_checks": {
+      "horizon_diff_deg_max": 0.22592965092700804,
+      "horizon_diff_deg_p95": 0.059472224126709515,
+      "sun_above_terrain_agreement_fraction": 1.0,
+      "ray_step_15_vs7p5m_horizon_diff_deg_max": 1.1070639192006269,
+      "ray_step_15_vs7p5m_horizon_diff_deg_p95": 0.11291576659166705,
+      "ray_step_15_vs7p5m_sun_visibility_agreement_fraction": 1.0
+    },
+    "synthetic_flat_equinox_hours": 12.0,
+    "hours_bounded_by_daylight": true,
+    "larger_horizon_never_increases_sun_hours": true
+  },
+  "comparison_sites": [
+    {
+      "id": "A",
+      "longitude": -74.2378663618687,
+      "latitude": 41.72941679152082,
+      "row": 183,
+      "column": 454,
+      "elevation_m": 504.7840576171875,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 0,
+      "slope_deg": 8.629700660705566,
+      "aspect_grid_deg": 350.47088623046875,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest cell to AOI grid centroid among nonwater/nondeveloped NLCD2016 cells with canopy <=30% and daily hours >= AOI valid-land median; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false
+    },
+    {
+      "id": "B",
+      "longitude": -74.23567662569505,
+      "latitude": 41.73156392639256,
+      "row": 175,
+      "column": 460,
+      "elevation_m": 479.9594421386719,
+      "potential_direct_sun_hours": 14.5,
+      "canopy_percent": 80,
+      "slope_deg": 9.448644638061523,
+      "aspect_grid_deg": 341.7895202636719,
+      "soil": {
+        "mukey": "295533",
+        "musym": "RXC",
+        "muname": "Rock outcrop-Arnot complex, 3 to 15 percent slopes",
+        "dominant_component": "Rock outcrop",
+        "dominant_drainage": null,
+        "major_components": "Rock outcrop 45%; Arnot 35%"
+      },
+      "sampling_rule": "Nearest valid-land cell at least 300 m from A, with canopy >=80% and potential sunlight within 0.2 hours of A; display sampling rule, not ecological threshold.",
+      "is_plant_observation": false,
+      "distance_from_a_m": 300.0
+    },
+    {
+      "id": "C",
+      "longitude": -74.22152136734977,
+      "latitude": 41.73876455580087,
+      "row": 148,
+      "column": 499,
+      "elevation_m": 331.6286315917969,
+      "potential_direct_sun_hours": 13.0,
+      "canopy_percent": 66,
+      "slope_deg": 4.732219219207764,
+      "aspect_grid_deg": 188.46559143066406,
+      "soil": {
+        "mukey": "295456",
+        "musym": "BOD",
+        "muname": "Bath-Nassau-Rock outcrop complex, hilly",
+        "dominant_component": "Bath",
+        "dominant_drainage": "Well drained",
+        "major_components": "Bath 40%; Nassau 25%; Rock outcrop 15%"
+      },
+      "sampling_rule": "Existing cinnamon fern record with smallest reported positional accuracy (ties by source URL); environmental values sampled at containing 30m cell.",
+      "is_plant_observation": true,
+      "observation_url": "https://www.inaturalist.org/observations/277257083",
+      "observation_accuracy_m": 3.0,
+      "observation_longitude": -74.2213583333,
+      "observation_latitude": 41.73868666669999
+    }
+  ],
+  "software": {
+    "python": "3.13.9",
+    "pvlib": "0.13.1",
+    "numpy": "2.4.4",
+    "rasterio": "1.5.0"
+  },
+  "source_sha256": {
+    "dem_30m.tif": "8054d53671d61e6ec941fe7e0cd75c58949eea057fedc85e092ff1ef917d2344",
+    "extended_dem_30m.tif": "db22440890cc2733dc184b00c43f70f7f148426fc799b16b21773cbabf02f0e5",
+    "slope.tif": "5be533f8f85789135fd1083b8169fb79a409f93077c8162c68474eb026e9085f",
+    "aspect.tif": "89134e5ef658a8964e2ec5c5559e37adbf07fb8ceb60b797965164ecb9fffbe0"
+  },
+  "category_precedence": "night (4), then away-facing surface (3), then terrain obstruction (2), then direct sun (1); categories are mutually exclusive"
+}
