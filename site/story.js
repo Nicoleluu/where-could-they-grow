@@ -1,9 +1,9 @@
 import {Map as LandscapeMap, Marker, setWorkerUrl} from './vendor/maplibre-gl.mjs';
-import {createSolarStory} from './solar-story.js';
-import {createHabitatStory} from './habitat-story.js';
-import {createFinalStory} from './final-story.js';
+import {createSolarStory} from './solar-story.js?v=separate-map-labels-1';
+import {createHabitatStory} from './habitat-story.js?v=separate-map-labels-1';
+import {createFinalStory} from './final-story.js?v=separate-map-labels-1';
 import {createMapDetail} from './map-detail.js';
-import {createReadingLayout} from './reading-layout.js';
+import {createReadingLayout,registerMapLabel} from './reading-layout.js?v=separate-map-labels-1';
 import {cameraPose, cameraValue, smooth, ridgeWeights} from './story-motion.mjs';
 setWorkerUrl(new URL('./vendor/maplibre-gl-worker.mjs',import.meta.url).href);
 const stage=document.querySelector('.map-stage'), status=document.querySelector('.map-status');
@@ -197,7 +197,7 @@ try{
    map.addLayer({id:'observations',type:'circle',source:'observations',paint:{'circle-radius':['interpolate',['linear'],['zoom'],10,3,14,5],'circle-color':['match',['get','scientific'],'Pinus rigida','#b59c54','Osmundastrum cinnamomeum','#67988a','#c88d9f'],'circle-stroke-width':1.2,'circle-stroke-color':'#fff','circle-opacity':1}});
    map.addLayer({id:'observations-ne',type:'circle',source:'observations_ne',paint:{'circle-radius':['interpolate',['linear'],['zoom'],10,3,14,5],'circle-color':['match',['get','scientific'],'Pinus rigida','#b59c54','Osmundastrum cinnamomeum','#67988a','#c88d9f'],'circle-stroke-width':1.2,'circle-stroke-color':'#fff','circle-opacity':0,'circle-stroke-opacity':0}});
    map.setTerrain({source:'dem',exaggeration:1});
-   const makeRidgeLabel=(point,html,className,kind,side)=>{const el=document.createElement('div');el.className=`ridge-map-label ${className}`;el.innerHTML=`<span class="ridge-label-content">${html}</span>`;el.style.setProperty('--reveal','0');el.style.visibility='hidden';return{marker:new Marker({element:el,anchor:'bottom'}).setLngLat(point).addTo(map),kind,side};};
+   const makeRidgeLabel=(point,html,className,kind,side)=>{const el=document.createElement('div');el.className=`ridge-map-label ${className}`;el.innerHTML=`<span class="ridge-label-content">${html}</span>`;el.style.setProperty('--reveal','0');el.style.visibility='hidden';return{marker:registerMapLabel(new Marker({element:el,anchor:'bottom'}).setLngLat(point).addTo(map)),kind,side};};
    ridgeMarkers=Object.entries(reading.profile.points).map(([key,p])=>makeRidgeLabel(p.coordinate,`${key==='crest'?'<span class="label-whisper">Ridge crest</span>':''}<span>${Math.round(p.elevation_m)} m</span>`,`section-label ${key}`,key==='crest'?'crest':'section',key));
    ridgeMarkers.push(...ridge.patches.map(p=>makeRidgeLabel(p.label_coordinate,`<span class="direction-dot ${p.id}"></span>${p.name}`,`aspect-label ${p.id}`,'aspect',p.id)));
    sunController=createSolarStory({map,Marker,data:sunStory,url,imageLayer,opacity,paint,request,stage});
@@ -210,7 +210,7 @@ try{
     {label:'Lake Minnewaska',point:[-74.235419,41.725235],className:'map-lake-label',anchor:'top-right',offset:[-9,15],scenes:[0,1]},
     {label:'Lake Awosting',point:[-74.290240,41.706210],className:'map-lake-label',anchor:'top',offset:[0,7],scenes:[0]}
    ];
-   contextMarkers=places.map(p=>{const el=document.createElement('div');el.className=`map-place-label ${p.className}`;el.textContent=p.label;if(p.detail){const detail=document.createElement('span');detail.className='label-detail';detail.textContent=p.detail;el.append(detail);}el.style.display='none';return{marker:new Marker({element:el,anchor:p.anchor,offset:p.offset}).setLngLat(p.point).addTo(map),scenes:p.scenes};});
+   contextMarkers=places.map(p=>{const el=document.createElement('div');el.className=`map-place-label ${p.className}`;el.textContent=p.label;if(p.detail){const detail=document.createElement('span');detail.className='label-detail';detail.textContent=p.detail;el.append(detail);}el.style.display='none';return{marker:registerMapLabel(new Marker({element:el,anchor:p.anchor,offset:p.offset}).setLngLat(p.point).addTo(map),p.anchor),scenes:p.scenes};});
    markers=info.map((s,j)=>{const el=document.createElement('div');el.className='site-marker';el.textContent=s.id;el.style.display='none';return new Marker({element:el}).setLngLat(j===2?[s.observation_longitude,s.observation_latitude]:[s.longitude,s.latitude]).addTo(map);});
    readingLayout=createReadingLayout({stage,steps,records:plantRecords});
    map.on('render',()=>readingLayout.update());

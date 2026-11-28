@@ -1,3 +1,4 @@
+import {registerMapLabel} from './reading-layout.js?v=separate-map-labels-1';
 import {smooth} from './story-motion.mjs';
 import {coverBandKey} from './map-detail.js';
 
@@ -33,7 +34,7 @@ export function createHabitatStory({map,Marker,data,display,url,imageLayer,opaci
  map.addLayer({id:'habitat-record-dot',type:'circle',source:'habitat-evidence',filter:['==',['get','role'],'observation'],paint:{'circle-radius':4,'circle-color':'#648974','circle-stroke-color':'#fff','circle-stroke-width':2,'circle-opacity':0,'circle-stroke-opacity':0}});
  map.addLayer({id:'habitat-patch-dots',type:'circle',source:'habitat-patches',paint:{'circle-radius':3,'circle-color':'#527c70','circle-stroke-width':1.5,'circle-stroke-color':'#fff','circle-opacity':0,'circle-stroke-opacity':0}});
  const labels=[];
- function label(coordinate,html,kind,id){const el=document.createElement('div');el.className=`habitat-map-label habitat-${kind}`;el.innerHTML=`<div class="habitat-label-content">${html}</div>`;reveal(el,0);const marker=new Marker({element:el,anchor:'bottom'}).setLngLat(coordinate).addTo(map);const entry={el,marker,kind,id};labels.push(entry);return entry;}
+ function label(coordinate,html,kind,id){const el=document.createElement('div');el.className=`habitat-map-label habitat-${kind}`;el.innerHTML=`<div class="habitat-label-content">${html}</div>`;reveal(el,0);const marker=registerMapLabel(new Marker({element:el,anchor:'bottom'}).setLngLat(coordinate).addTo(map));const entry={el,marker,kind,id};labels.push(entry);return entry;}
  data.patches.forEach(p=>label(p.coordinate,`<span>${p.name} sample</span><strong>${p.sun_median.toFixed(1)} h terrain sun</strong><small>${p.canopy_median}% tree cover · median</small>`,'ridge',p.id));
  data.sites.forEach(s=>label(s.coordinate,`<span class="habitat-site-name"><b>${s.id}</b> ${s.id==='C'?'Recorded cinnamon fern':s.id==='A'?'Open cell':'Tree-covered cell'}</span><strong>${s.canopy_percent}% crown cover</strong><small>${s.potential_direct_sun_hours.toFixed(1)} h terrain sun</small>`,'site',s.id));
  label([-74.2315,41.7340],'<span>RXC map unit</span><strong>Rock outcrop + Arnot</strong><small>Components are mixed within this boundary</small>','soil','ab');

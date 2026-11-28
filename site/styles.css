@@ -485,23 +485,29 @@
 .map-stage[data-opening="true"] .map-place-label{opacity:var(--opening-labels,0)!important}
 .map-stage.failed .map-status{opacity:1}
 
-/* A key belongs to its explanation, never to a fixed panel beneath it. */
-.map-stage .map-legend[hidden]{display:none!important}
-.record-map-key,.scene-map-key{clear:both;border-top:1px solid #b5c8c666;padding-top:14px;margin:20px 0;font-size:12px;line-height:1.6;color:#52696d}
-.record-map-key .legend-title{font-size:13px}
-.record-map-key .record-legend-note{font-size:11px}
-.scene-map-key .legend-title{font-size:12px}
-.scene-map-key .detail-contour-key{display:block;font-size:10px;line-height:1.5;margin-top:6px}
-.scene-map-key .cover-band-key{font-size:11px}
-.scene-map-key .answer-soil-key{display:block;margin-top:10px}
-.scene-map-key .sample-outline-key{margin-right:7px}
-.story-note .solar-inline-key{display:flex;flex-wrap:wrap;gap:7px 12px;font-size:12px;line-height:1.6;margin-top:18px;color:#5f767e}
-.solar-inline-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
-.story-note .habitat-inline-key{display:block;margin:17px 0 21px;font-size:12px;line-height:1.6;color:#526d5d}
-.story-note .habitat-inline-key>.cover-band-key{display:grid;grid-template-columns:repeat(4,1fr)}
-.story-note .habitat-inline-key .detail-contour-key{display:block;font-size:10px;margin-top:6px}
-.landscape-journey>.map-stage [data-reading-hidden="true"]{opacity:0!important;pointer-events:none!important}
+/* Separate per-scene keys and geographic labels, fitted to the reading space. */
+.landscape-journey>.map-stage .map-legend[data-layout-managed]{display:block;position:absolute;left:0;top:0;right:auto;bottom:auto;transform:none;translate:var(--layout-x,0px) var(--layout-y,0px);width:var(--key-width,280px);min-width:0;max-width:none;padding:13px 16px;background:#fffffff0;backdrop-filter:blur(4px);font-size:12px;line-height:1.6;z-index:3}
+.landscape-journey>.map-stage .map-legend[data-empty="true"]{display:none}
+.map-legend[data-layout-managed] .legend-title{font-size:13px}
+.map-legend[data-layout-managed] .detail-contour-key{font-size:10px!important;margin-top:6px}
+.map-legend[data-layout-managed] .legend-caution{display:block;line-height:1.5;margin-top:7px}
+.map-legend[data-layout-managed] .record-legend-note{font-size:11px}
+.map-stage .maplibregl-marker[data-layout-managed],.map-stage :is(.map-caption,.north,.solar-position,.map-source,.map-status){translate:var(--layout-x,0px) var(--layout-y,0px)}
+.map-stage .maplibregl-marker[data-layout-managed]{z-index:2}
+.map-stage .maplibregl-marker[data-layout-managed]::after{display:none!important}
+.map-label-leaders{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:1}
+.map-label-leaders path{fill:none;stroke:#6e8a80;stroke-width:.75;stroke-opacity:.62}
+.story-note :is(.record-map-key,.scene-map-key,.solar-inline-key,.habitat-inline-key){display:none!important}
 @media(max-width:700px){
- .record-map-key,.scene-map-key{margin:17px 0;font-size:12px}
- .story-note .solar-inline-key{font-size:11px}
+ .landscape-journey>.map-stage .map-legend[data-layout-managed]{font-size:10px;padding:8px 11px;line-height:1.45}
+ .map-legend[data-layout-managed] .legend-title{font-size:11px;margin-bottom:3px}
+ .map-legend[data-layout-managed] .record-legend-note{font-size:10px;line-height:1.4}
+ .map-legend[data-layout-managed] .detail-contour-key{font-size:9px!important;line-height:1.4}
+ .map-legend[data-layout-managed] .final-legend-status,.map-legend[data-layout-managed] .legend-caution{display:none}
+ .map-stage .map-scope-label{max-width:185px;white-space:normal}
+ .map-stage .final-context{max-width:175px;white-space:normal}
+ .map-stage .final-map-label strong{font-size:11px}
+ .map-stage .habitat-map-label{max-width:180px;white-space:normal}
 }
+
+.map-stage[data-opening="true"] .map-label-leaders{opacity:var(--opening-labels,0)}

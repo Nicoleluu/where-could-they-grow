@@ -1,3 +1,4 @@
+import {registerMapLabel} from './reading-layout.js?v=separate-map-labels-1';
 import {smooth} from './story-motion.mjs';
 import {coverBandKey} from './map-detail.js';
 
@@ -36,7 +37,7 @@ export function createFinalStory({map,Marker,data,opacity,paint,stage}){
  map.addLayer({id:'final-sites',type:'circle',source:'habitat-evidence',filter:['all',['==',['get','role'],'sample'],['in',['get','id'],['literal',['A','B']]]],paint:{'circle-radius':3.5,'circle-color':'#688575','circle-stroke-color':'white','circle-stroke-width':1.5,'circle-opacity':0,'circle-stroke-opacity':0}});
  map.addLayer({id:'final-observation',type:'circle',source:'habitat-evidence',filter:['==',['get','role'],'observation'],paint:{'circle-radius':3.5,'circle-color':'#688575','circle-stroke-color':'white','circle-stroke-width':1.5,'circle-opacity':0,'circle-stroke-opacity':0}});
  const markers=[];
- function marker(point,html,kind){const el=document.createElement('div');el.className=`final-map-label ${kind}`;el.innerHTML=`<div>${html}</div>`;el.style.visibility='hidden';const m=new Marker({element:el,anchor:'bottom'}).setLngLat(point).addTo(map);const entry={el,m,kind};markers.push(entry);return entry;}
+ function marker(point,html,kind){const el=document.createElement('div');el.className=`final-map-label ${kind}`;el.innerHTML=`<div>${html}</div>`;el.style.visibility='hidden';const m=registerMapLabel(new Marker({element:el,anchor:'bottom'}).setLngLat(point).addTo(map));const entry={el,m,kind};markers.push(entry);return entry;}
  const pair=data.sites.map(s=>marker(s.coordinate,`<span class="final-site-id">${s.id}</span><strong class="final-site-reading"></strong><small class="final-site-data"></small>`,'final-site'));
  marker([-74.23677,41.73049],'<strong>A + B · the reading changes</strong><small>Equal sun, different cover; shared soil clue</small>','final-context');
  marker([-74.2213583333,41.7386866667],'<strong>Fern observation C</strong><small>Local moisture remains unmeasured</small>','final-context');

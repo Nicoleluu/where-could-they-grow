@@ -1,3 +1,4 @@
+import {registerMapLabel} from './reading-layout.js?v=separate-map-labels-1';
 import {smooth,clamp} from './story-motion.mjs';
 
 // Hold each modeled moment while its explanation is readable. Advance through
@@ -24,9 +25,9 @@ export function createSolarStory({map,Marker,data,url,imageLayer,opacity,paint,r
  map.addLayer({id:'solar-ray-points',type:'circle',source:'solar-sightline',filter:['!=',['get','role'],'sightline'],paint:{'circle-radius':3.5,'circle-color':'#55798b','circle-stroke-width':1.5,'circle-stroke-color':'#ffffff','circle-opacity':0,'circle-stroke-opacity':0}});
  map.addSource('solar-patch-points',{type:'geojson',data:{type:'FeatureCollection',features:data.patches.map(p=>({type:'Feature',properties:{id:p.id},geometry:{type:'Point',coordinates:p.label_coordinate}}))}});
  map.addLayer({id:'solar-patch-points',type:'circle',source:'solar-patch-points',paint:{'circle-radius':3,'circle-color':'#ffffff','circle-stroke-width':1.2,'circle-stroke-color':'#6d8e91','circle-opacity':0,'circle-stroke-opacity':0}});
- const patchLabels=data.patches.map(p=>{const el=document.createElement('div');el.className='solar-patch-label';el.innerHTML=`<span class="solar-patch-name">${p.name} slope</span><strong class="solar-patch-value"></strong><span class="solar-patch-detail"></span>`;el.style.visibility='hidden';return{patch:p,el,marker:new Marker({element:el,anchor:'bottom'}).setLngLat(p.label_coordinate).addTo(map)};});
+ const patchLabels=data.patches.map(p=>{const el=document.createElement('div');el.className='solar-patch-label';el.innerHTML=`<span class="solar-patch-name">${p.name} slope</span><strong class="solar-patch-value"></strong><span class="solar-patch-detail"></span>`;el.style.visibility='hidden';return{patch:p,el,marker:registerMapLabel(new Marker({element:el,anchor:'bottom'}).setLngLat(p.label_coordinate).addTo(map))};});
  const blocker=document.createElement('div');blocker.className='solar-blocker-label';blocker.innerHTML='<span class="blocker-title">Blocking hillside</span><span class="blocker-detail">Skyline from the marked NW cell</span>';blocker.style.visibility='hidden';
- const blockerMarker=new Marker({element:blocker,anchor:'bottom',offset:[0,-18]}).setLngLat(data.evening_ray.blocker).addTo(map);
+ const blockerMarker=registerMapLabel(new Marker({element:blocker,anchor:'bottom',offset:[0,-18]}).setLngLat(data.evening_ray.blocker).addTo(map));
  function layout(){patchLabels.forEach(({marker,el,patch})=>{const side=patch.id==='nw'?-1:1,below=innerWidth>=701&&patch.id==='se'&&currentU>5.45&&currentU<6.8;el.dataset.placement=innerWidth<701?'above':below?'below':patch.id;marker.setOffset(innerWidth<701?[patch.id==='nw'?-17:-4,-28]:below?[0,78]:[side*(el.offsetWidth/2+10),-12]);});blockerMarker.setOffset(innerWidth<701?[40,-20]:[0,-18]);}
  function show(el,a){const value=String(Math.round(a*1000)/1000);if(el===hud)el.style.opacity=value;else el.style.setProperty('--reveal',value);el.style.visibility=a>.01?'visible':'hidden';}
  function cardinal(deg){return ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'][Math.round(deg/22.5)%16];}
