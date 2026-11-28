@@ -19,7 +19,7 @@ story=(HERE/'site/story.fragment.html').read_text()
 meta=json.loads((HERE/'site/map-data/solar_metadata.json').read_text())
 median=meta['daily_hours_quantiles']['median']
 story=story.replace('median of 14.0 hours',f'median of {median:.1f} hours')
-version=hashlib.sha256((HERE/'site/styles.css').read_bytes()+(HERE/'site/story.js').read_bytes()+(HERE/'site/story-motion.mjs').read_bytes()+(HERE/'site/solar-story.js').read_bytes()+(HERE/'site/habitat-story.js').read_bytes()+(HERE/'site/final-story.js').read_bytes()+(HERE/'site/map-detail.js').read_bytes()).hexdigest()[:12]
+version=hashlib.sha256((HERE/'site/styles.css').read_bytes()+(HERE/'site/story.js').read_bytes()+(HERE/'site/story-motion.mjs').read_bytes()+(HERE/'site/solar-story.js').read_bytes()+(HERE/'site/habitat-story.js').read_bytes()+(HERE/'site/final-story.js').read_bytes()+(HERE/'site/map-detail.js').read_bytes()+(HERE/'site/reading-layout.js').read_bytes()).hexdigest()[:12]
 # One sticky map spans the botanical opening and every GIS scene. Moving the
 # existing stage keeps the data, viewport and camera continuous at the handoff.
 stage_start=story.index('  <div class="map-stage">')

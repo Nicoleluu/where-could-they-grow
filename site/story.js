@@ -3,6 +3,7 @@ import {createSolarStory} from './solar-story.js';
 import {createHabitatStory} from './habitat-story.js';
 import {createFinalStory} from './final-story.js';
 import {createMapDetail} from './map-detail.js';
+import {createReadingLayout} from './reading-layout.js';
 import {cameraPose, cameraValue, smooth, ridgeWeights} from './story-motion.mjs';
 setWorkerUrl(new URL('./vendor/maplibre-gl-worker.mjs',import.meta.url).href);
 const stage=document.querySelector('.map-stage'), status=document.querySelector('.map-status');
@@ -10,6 +11,7 @@ const legend=document.querySelector('.map-legend'), sceneName=document.querySele
 const terrainNote=document.querySelector('.terrain-display');
 const botanicalOpening=document.getElementById('plant-opening-preview');
 let openingBottom=0;
+let readingLayout;
 const steps=[...document.querySelectorAll('.map-step')], reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const base=new URL('./map-data/',import.meta.url), url=p=>new URL(p,base).href;
 // URL serialisation escapes braces; tile templates must retain their placeholders.
@@ -63,7 +65,7 @@ function setScene(i){
  contextMarkers.forEach(({marker,scenes})=>{marker.getElement().style.display=scenes.includes(i)?'block':'none';});
  if(i===2||i===3){opacity('aoi-line',0);opacity('boundary-line',0);opacity('contours',.12);sceneName.textContent='South of Lake Minnewaska';}
  markers.forEach((m,j)=>{m.getElement().style.display='none';});
- if(i<=1){legend.innerHTML=plantRecords(i===1);steps[i].querySelector('.mobile-records').innerHTML=plantRecords(i===1);sceneDetail.textContent=i===0?'Shawangunk Ridge · Ulster County':'22.35 km² · terrain, canopy and soil';}
+ if(i<=1){legend.innerHTML=plantRecords(i===1);sceneDetail.textContent=i===0?'Shawangunk Ridge · Ulster County':'22.35 km² · terrain, canopy and soil';}
  if(i===2){legend.innerHTML='';sceneDetail.textContent='A 360 m section across the ridge';}
  if(i===3){legend.innerHTML='';sceneDetail.textContent='Two slope patches, different directions';}
  if(i>=4&&i<=6){legend.innerHTML=items('Color now shows sunlight',[swatch('#dfc17b','Direct sun'),swatch('#668c9d','Terrain blocks sun'),swatch('#b8b0c6','Faces away')]);}
@@ -210,6 +212,8 @@ try{
    ];
    contextMarkers=places.map(p=>{const el=document.createElement('div');el.className=`map-place-label ${p.className}`;el.textContent=p.label;if(p.detail){const detail=document.createElement('span');detail.className='label-detail';detail.textContent=p.detail;el.append(detail);}el.style.display='none';return{marker:new Marker({element:el,anchor:p.anchor,offset:p.offset}).setLngLat(p.point).addTo(map),scenes:p.scenes};});
    markers=info.map((s,j)=>{const el=document.createElement('div');el.className='site-marker';el.textContent=s.id;el.style.display='none';return new Marker({element:el}).setLngLat(j===2?[s.observation_longitude,s.observation_latitude]:[s.longitude,s.latitude]).addTo(map);});
+   readingLayout=createReadingLayout({stage,steps,records:plantRecords});
+   map.on('render',()=>readingLayout.update());
    ready=true;status.textContent='';window.__landscapeQA.ready=true;window.__landscapeQA.terrain=map.getTerrain();window.__landscapeQA.map=map;geometry();
    map.on('idle',()=>{window.__landscapeQA.initialTilesLoaded=map.areTilesLoaded();stage.dataset.tilesLoaded=String(map.areTilesLoaded());stage.dataset.terrainElevation=String(map.queryTerrainElevation([-74.23786636,41.72941679]));stage.dataset.mapErrors=String(failures.length);stage.dataset.rasterOpacities=JSON.stringify(Object.fromEntries(['relief','tint','sun-state','sun-hours','canopy'].map(k=>[k,map.getPaintProperty(k,'raster-opacity')])));});
   }catch(error){fail(error);}

@@ -484,3 +484,24 @@
 .map-stage[data-opening="true"] .map-status{opacity:var(--opening-chrome,0)}
 .map-stage[data-opening="true"] .map-place-label{opacity:var(--opening-labels,0)!important}
 .map-stage.failed .map-status{opacity:1}
+
+/* A key belongs to its explanation, never to a fixed panel beneath it. */
+.map-stage .map-legend[hidden]{display:none!important}
+.record-map-key,.scene-map-key{clear:both;border-top:1px solid #b5c8c666;padding-top:14px;margin:20px 0;font-size:12px;line-height:1.6;color:#52696d}
+.record-map-key .legend-title{font-size:13px}
+.record-map-key .record-legend-note{font-size:11px}
+.scene-map-key .legend-title{font-size:12px}
+.scene-map-key .detail-contour-key{display:block;font-size:10px;line-height:1.5;margin-top:6px}
+.scene-map-key .cover-band-key{font-size:11px}
+.scene-map-key .answer-soil-key{display:block;margin-top:10px}
+.scene-map-key .sample-outline-key{margin-right:7px}
+.story-note .solar-inline-key{display:flex;flex-wrap:wrap;gap:7px 12px;font-size:12px;line-height:1.6;margin-top:18px;color:#5f767e}
+.solar-inline-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.story-note .habitat-inline-key{display:block;margin:17px 0 21px;font-size:12px;line-height:1.6;color:#526d5d}
+.story-note .habitat-inline-key>.cover-band-key{display:grid;grid-template-columns:repeat(4,1fr)}
+.story-note .habitat-inline-key .detail-contour-key{display:block;font-size:10px;margin-top:6px}
+.landscape-journey>.map-stage [data-reading-hidden="true"]{opacity:0!important;pointer-events:none!important}
+@media(max-width:700px){
+ .record-map-key,.scene-map-key{margin:17px 0;font-size:12px}
+ .story-note .solar-inline-key{font-size:11px}
+}
